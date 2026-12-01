@@ -38,17 +38,19 @@ AFFILIATE_TAG = "russmoore-20"
 ZONE = dt.timezone(dt.timedelta(hours=-5), name="ET")  # America/New_York standard; see label
 SITE_NAME = "Daily Deal Finds"
 SITE_URL = "https://rjmoore531.github.io/daily-deal-finds/"
-OG_TITLE = "Black Friday Deals: My Top Picks Are Live! | Daily Deal Finds"
+OG_TITLE = "Holiday Deals: My Top Picks Are Live! | Daily Deal Finds"
 OG_DESCRIPTION = (
-    "My top Black Friday picks are live! A family-friendly roundup of deals on "
+    "My top holiday picks are live! A family-friendly roundup of deals on "
     "toys, LEGO, tech, tools, home, and holiday gifts."
 )
 OG_IMAGE = SITE_URL + "og-image.png"
 OG_IMAGE_ALT = (
-    "Black Friday Deals: My Top Picks Are Live! Daily Deal Finds — "
+    "Holiday Deals: My Top Picks Are Live! Daily Deal Finds — "
     "toys, LEGO, tech, tools and more."
 )
 DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases."
+STOREFRONT_URL = "https://www.amazon.com/shop/russmoore"
+STOREFRONT_LABEL = "Shop my Amazon Storefront"
 
 USER_AGENT = (
     "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
@@ -619,6 +621,11 @@ def render(data: dict) -> str:
     og_image = html.escape(OG_IMAGE, quote=True)
     og_alt = html.escape(OG_IMAGE_ALT, quote=True)
     og_site = html.escape(data.get("site_name") or SITE_NAME, quote=True)
+    storefront_href = html.escape(STOREFRONT_URL, quote=True)
+    storefront_link = (
+        f'<a class="storefront-btn" href="{storefront_href}" target="_blank" '
+        f'rel="nofollow sponsored noopener">{html.escape(STOREFRONT_LABEL)}</a>'
+    )
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -657,6 +664,7 @@ def render(data: dict) -> str:
       <p class="lede">Hand-picked Amazon finds in kids' toys, LEGO, tech, tools, toiletries &amp; bath, home decor, kitchen, and holiday gifts. Updated daily, with a short note on why each one made the list.</p>
       <p class="updated">Last updated {updated}</p>
       <p class="disclosure">{html.escape(DISCLOSURE)}</p>
+      <p class="storefront-wrap">{storefront_link}</p>
       <nav class="nav" aria-label="Deal categories">
         {nav}
       </nav>
@@ -670,6 +678,7 @@ def render(data: dict) -> str:
   <footer class="footer">
     <div class="wrap">
       <p>{html.escape(DISCLOSURE)}</p>
+      <p class="storefront-wrap">{storefront_link}</p>
       <p>{site} is an independent deals guide. It is not affiliated with, endorsed by, or sponsored by Amazon or its affiliates, other than through the Amazon Associates program.</p>
       <p>Product availability and discounts can change or sell out. Please review the live listing, shipping details, and age guidance on Amazon before you buy.</p>
     </div>
