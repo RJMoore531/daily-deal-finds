@@ -1,820 +1,820 @@
 {
   "site_name": "Daily Deal Finds",
   "affiliate_tag": "russmoore-20",
-  "last_updated": "2026-12-01T05:48:25.863238-05:00",
-  "last_updated_label": "Tuesday, December 1, 2026, 5:48 AM ET",
+  "last_updated": "2026-12-02T05:50:37.513136-05:00",
+  "last_updated_label": "Wednesday, December 2, 2026, 5:50 AM ET",
   "sections": [
     {
       "id": "kids",
       "title": "Kids' Toys",
-      "intro": "Extended Cyber Week toy picks: Nex Playground, Toniebox 2, a Melissa & Doug ice cream counter, a talking microscope, Hydraulic Boxing Bots, Barbie, Hot Wheels, Play-Doh, a wooden grocery store, and PAW Patrol."
+      "intro": "Post-Cyber Week toy picks: a Minecraft minecart RC, a Bluey Big Heeler car, Hot Wheels, family board games, National Geographic and Snap Circuits STEM kits, Gravity Maze, a kids' go kart, and a KidKraft activity table."
     },
     {
       "id": "lego",
       "title": "LEGO",
-      "intro": "A Festive Gingerbread House, Gingerbread AT-AT, Creator Ferris Wheel, Classic brick box, Star Wars Star Destroyer and AT-TE, Animal Crossing, Moana, Friends, a Technic Mars Rover, and a Christmas centerpiece."
+      "intro": "DUPLO Animals on Wheels, Pok\u00e9mon SMART Play sets and Eevee, the Fortnite Battle Bus, Star Wars Grogu, Luke, and Yoda builds, Disney Princess, Marvel H.E.R.B.I.E., a Classic brick box, and a Speed Champions Ferrari."
     },
     {
       "id": "tech",
       "title": "Tech",
-      "intro": "Bose QuietComfort headphones, a Switch 2 Mario Kart bundle, AirPods Pro 3, AirTags, Anker charging, a Kasa smart plug, Fire TV Stick 4K Plus, Echo Dot, Skylight Calendar, iPad mini, and an Alexa tablet."
+      "intro": "AirTag (2nd Gen), JBL Go 4, Blink Mini 2K+, Bose QuietComfort, a Switch 2 Mario Kart bundle, an INIU power bank, USB-C EarPods, Roku Ultra, iPad mini, Ring Solar Pathlight, Apple Watch Series 12, and Garmin Forerunner 570."
     },
     {
       "id": "tools",
       "title": "Tools",
-      "intro": "DeWalt combo, 3-tool, impact driver, battery, and socket deals, Milwaukee M12 rotary and cut-off tools and an M18 FUEL saw, Knipex Cobra pliers, Black+Decker, Bosch, and Craftsman kits."
+      "intro": "DeWalt drill kits, a battery 4-pack, USB-C charging kit, and drill bits, Milwaukee M12 impact and rotary tools, a Kreg pocket hole jig, DeWalt and Craftsman mechanics sets, Knipex Cobra pliers, and a Black+Decker screwdriver."
     },
     {
       "id": "bath",
       "title": "Toiletries & Bath",
-      "intro": "Philips Sonicare toothbrushes and water flossers, LANE LINEN, American Soft Linen, and Brooklinen towels, a memory foam bath mat set, a cordless spin scrubber, and a pumice toilet cleaner."
+      "intro": "Philips Sonicare 4100, 6500, and 6700 toothbrushes, Waterpik cordless flossers, Aquasonic and TAO Clean brushes, American Soft Linen, White Classic, Tens, and LANE LINEN towels, and a Moen handheld showerhead."
     },
     {
       "id": "decor",
       "title": "Home Decor",
-      "intro": "Bedsure, Eddie Bauer, and red holiday throws, MIULEE and decorUhome pillow covers, pillow inserts, Loloi and Unique Loom rugs, and a candle warmer lamp."
+      "intro": "Govee smart floor and table lamps, a Globe Electric reading lamp, Bedsure and Beautyrest throws, Loloi, Unique Loom, nuLOOM, and Safavieh rugs, metal wall art, and a candle warmer lamp."
     },
     {
       "id": "kitchen",
       "title": "Kitchen & Small Appliances",
-      "intro": "KitchenAid stand mixers and shears, Breville and De'Longhi espresso, Ninja CREAMi, Cosori, Le Creuset, YETI, Rubbermaid, stretch lids, and a Fullstar chopper for holiday cooking."
+      "intro": "Ninja air fryer, blender, coffee maker, and waffle maker, Instant Pot air fryer and pressure cooker, Breville Bambino Plus, KitchenAid Artisan, Cuisinart cookware and knives, Caraway, and YETI."
     },
     {
       "id": "holiday",
       "title": "Holiday Deals",
-      "intro": "Balsam Hill and Yaheetech trees, a pre-lit garland and wreath, ornament sets, Brightown and Govee smart lights, stocking holders, a rattan tree collar, a rubber duck advent calendar, and Snoopy doormats."
+      "intro": "Ornament sets, glass icicles, a pre-lit garland and wreath, a snowflake projector topper, Best Choice pre-lit trees, lighted birch trees, a Santa bathroom set, gemstone and Little Golden Books advent calendars, and a Fraser Fir candle."
     }
   ],
   "deals": [
     {
-      "asin": "B0D2JGYX3F",
+      "asin": "B0G43VLL9L",
       "section": "kids",
-      "title": "Nex Playground Active Play System",
-      "blurb": "A motion-play console that gets the whole family moving with active games.",
-      "badge": "Big gift",
-      "source": "Tom's Guide"
+      "title": "Mattel Minecraft Minecart RC with Steve",
+      "blurb": "A remote-control minecart with wheelie stunts and turbo boost for young Minecraft fans.",
+      "badge": "Gamer pick",
+      "source": "Black Friday Is Here"
     },
     {
-      "asin": "B0FJ2ZJHHT",
+      "asin": "B0DQ6R9D9Z",
       "section": "kids",
-      "title": "Toniebox 2 Audio Player Starter Set",
-      "blurb": "A cuddly, screen-free audio player that plays stories when kids add a figure.",
-      "badge": "Storytime",
-      "source": "Parents"
+      "title": "Bluey Big Heeler 4WD Toy Car with Bingo & Chilli Plush",
+      "blurb": "A mega-sized Heeler family car with plush buddies and hood storage for Bluey fans.",
+      "badge": "Bluey favorite",
+      "source": "Black Friday Is Here"
     },
     {
-      "asin": "B01B1V10KA",
+      "asin": "B0FFTCJR4W",
       "section": "kids",
-      "title": "Melissa & Doug Wooden Scoop & Serve Ice Cream Counter",
-      "blurb": "A wooden ice cream shop set for hours of pretend scooping and serving.",
-      "badge": "Pretend play",
-      "source": "Parents"
+      "title": "Hot Wheels City Shark Chomp Beach Playset",
+      "blurb": "A shark-themed track set with a 1:64 die-cast car for quick, chompy races.",
+      "badge": "Stocking stuffer",
+      "source": "Black Friday Is Here"
     },
     {
-      "asin": "B072QH418H",
+      "asin": "B08BHHRSPK",
       "section": "kids",
-      "title": "Educational Insights GeoSafari Talking Microscope Featuring Bindi Irwin",
-      "blurb": "A kid-friendly talking microscope that shares animal facts with every slide.",
+      "title": "The Game of Life Board Game",
+      "blurb": "The classic spin-and-move family game for 2 to 4 players, ages 8 and up.",
+      "badge": "Family game night",
+      "source": "Koupon"
+    },
+    {
+      "asin": "B00S732WJE",
+      "section": "kids",
+      "title": "Guess Who? Classic Board Game",
+      "blurb": "The two-player guessing game with the classic characters, great for ages 6+.",
+      "badge": "Classic",
+      "source": "Koupon"
+    },
+    {
+      "asin": "B09D4QRJ8Y",
+      "section": "kids",
+      "title": "Hasbro Battleship Classic Board Game",
+      "blurb": "Head-to-head naval strategy for two players, ages 7 and up.",
+      "badge": "Strategy game",
+      "source": "Koupon"
+    },
+    {
+      "asin": "B085WF9CHH",
+      "section": "kids",
+      "title": "National Geographic Magic Chemistry Set",
+      "blurb": "Ten science-powered magic tricks that turn chemistry into a show for ages 8 to 12.",
       "badge": "STEM pick",
-      "source": "Parents"
-    },
-    {
-      "asin": "B0BTR1444F",
-      "section": "kids",
-      "title": "Thames & Kosmos Hydraulic Boxing Bots",
-      "blurb": "Build two hydraulic robots, then battle them head-to-head with water power.",
-      "badge": "Build & play",
-      "source": "Parents"
-    },
-    {
-      "asin": "B09BW3CP9V",
-      "section": "kids",
-      "title": "Barbie Doll and Pets Set with Mommy Dog and Puppies",
-      "blurb": "A Barbie doll with a mommy dog, puppies, and pet accessories for caring play.",
-      "badge": "Doll pick",
       "source": "Koupon"
     },
     {
-      "asin": "B0BCMDJMHZ",
+      "asin": "B00IUAAK2A",
       "section": "kids",
-      "title": "Hot Wheels Barbie RC Corvette",
-      "blurb": "A remote-control Barbie Corvette from the movie that zips across the floor.",
-      "badge": "RC fun",
-      "source": "Koupon"
+      "title": "ThinkFun Gravity Maze Marble Logic Game",
+      "blurb": "A falling-marble puzzle game with challenge cards that build planning skills.",
+      "badge": "Brain builder",
+      "source": "Black Friday Is Here"
     },
     {
-      "asin": "B0B292RRHZ",
+      "asin": "B00008BFZH",
       "section": "kids",
-      "title": "Play-Doh Peppa's Ice Cream Playset",
-      "blurb": "An ice cream truck playset with Peppa and George figures and five dough cans.",
-      "badge": "Budget pick",
-      "source": "Koupon"
+      "title": "Snap Circuits Explorer SC-100 Electronics Kit",
+      "blurb": "Snap-together parts for 100+ beginner electronics projects, ages 8+.",
+      "badge": "STEM pick",
+      "source": "Black Friday Is Here"
     },
     {
-      "asin": "B07XC3JGK6",
+      "asin": "B0BHXPB9XG",
       "section": "kids",
-      "title": "Hot Wheels Mario Kart Die-Cast Cars, 4-Pack",
-      "blurb": "Four Mario Kart racers in die-cast form for track play or collecting.",
-      "badge": "Stocking stuffer",
-      "source": "Koupon"
+      "title": "National Geographic Magnetic Marble Run",
+      "blurb": "A magnetic track-and-trick marble run kids can stick to the fridge or a whiteboard.",
+      "badge": "Builder fun",
+      "source": "Black Friday Is Here"
     },
     {
-      "asin": "B01DUK4FFM",
+      "asin": "B0HHHNVC3W",
       "section": "kids",
-      "title": "Barbie 3-Story Townhouse Dollhouse Playset",
-      "blurb": "A three-story dollhouse with an elevator and furnished rooms to explore.",
+      "title": "Gotrax Dyno Drift Electric Go Kart for Kids",
+      "blurb": "A 24V drift kart for ages 8+ with dual motors and a parent-friendly top speed.",
       "badge": "Big gift",
-      "source": "Koupon"
+      "source": "9to5Toys"
     },
     {
-      "asin": "B0DQBMGWZX",
+      "asin": "B001FVRS0I",
       "section": "kids",
-      "title": "Best Choice Products Kids Wooden Grocery Store Playset",
-      "blurb": "A wooden supermarket stand for pretend shopping, stocking, and checkout.",
-      "badge": "Pretend play",
-      "source": "Country Living"
+      "title": "KidKraft 2-in-1 Activity Table with Bricks and Train Set",
+      "blurb": "A reversible play table with 200 building bricks and a 30-piece wooden train set.",
+      "badge": "Playroom pick",
+      "source": "TrackPin"
     },
     {
-      "asin": "B0GH39S2GJ",
-      "section": "kids",
-      "title": "PAW Patrol: The Dino Movie Megasaurus Dino Vehicle",
-      "blurb": "A big dino vehicle from the new PAW Patrol movie for rescue adventures.",
-      "badge": "Preschool pick",
-      "source": "Country Living"
-    },
-    {
-      "asin": "B0G2T2Q1RH",
+      "asin": "B0DRW5DBY3",
       "section": "lego",
-      "title": "LEGO Festive Gingerbread House",
-      "blurb": "A candy-coated gingerbread house build with a Santa minifigure.",
-      "badge": "Holiday build",
-      "source": "Tom's Guide"
+      "title": "LEGO DUPLO 3-in-1 Animals on Wheels (10448)",
+      "blurb": "A toddler-friendly DUPLO set that rebuilds into three animal vehicles, ages 2+.",
+      "badge": "Toddler pick",
+      "source": "Brickset"
     },
     {
-      "asin": "B00NHQF6MG",
+      "asin": "B0G2SSGJ1Z",
       "section": "lego",
-      "title": "LEGO Classic Large Creative Brick Box (10698)",
-      "blurb": "A big tub of colorful bricks for open-ended building at any age.",
-      "badge": "Creative play",
-      "source": "Tom's Guide"
-    },
-    {
-      "asin": "B0G2STSGW3",
-      "section": "lego",
-      "title": "LEGO Star Wars Gingerbread AT-AT Walker (40806)",
-      "blurb": "A festive gingerbread twist on the classic AT-AT, with a gingerbread Darth Vader.",
-      "badge": "Holiday build",
-      "source": "Tom's Guide"
-    },
-    {
-      "asin": "B0G2T13NTV",
-      "section": "lego",
-      "title": "LEGO Creator 3-in-1 Ferris Wheel",
-      "blurb": "A spinning Ferris wheel that rebuilds into a UFO ride or a carousel.",
-      "badge": "3-in-1",
-      "source": "Tom's Guide"
-    },
-    {
-      "asin": "B0CRWRY5RM",
-      "section": "lego",
-      "title": "LEGO Star Wars Imperial Star Destroyer (75394)",
-      "blurb": "A big, detailed Star Destroyer for display and play.",
-      "badge": "Star Wars",
-      "source": "9to5Toys"
-    },
-    {
-      "asin": "B09XWQ7X53",
-      "section": "lego",
-      "title": "LEGO Star Wars AT-TE Walker (75337)",
-      "blurb": "A posable six-legged AT-TE walker with clone trooper minifigures.",
-      "badge": "Star Wars",
-      "source": "9to5Toys"
-    },
-    {
-      "asin": "B0CGY1LZ78",
-      "section": "lego",
-      "title": "LEGO Animal Crossing Nook's Cranny & Rosie's House (77050)",
-      "blurb": "Nook's Cranny shop and Rosie's house for Animal Crossing fans.",
-      "badge": "Animal Crossing",
-      "source": "9to5Toys"
-    },
-    {
-      "asin": "B0CGYM2LMB",
-      "section": "lego",
-      "title": "LEGO Creator 3-in-1 Space Astronaut (31152)",
-      "blurb": "An astronaut that rebuilds into a space dog or a viper jet.",
-      "badge": "3-in-1",
-      "source": "9to5Toys"
-    },
-    {
-      "asin": "B0G2T2742B",
-      "section": "lego",
-      "title": "LEGO Disney Moana Kakamora (43293)",
-      "blurb": "A Moana build featuring the coconut-armored Kakamora.",
-      "badge": "Disney",
-      "source": "9to5Toys"
-    },
-    {
-      "asin": "B0G2T1CGPK",
-      "section": "lego",
-      "title": "LEGO Friends Pizza Truck (42694)",
-      "blurb": "A small pizza truck build that makes an easy stocking stuffer.",
+      "title": "LEGO Pok\u00e9mon SMART Play: Jigglypuff Concert (72159)",
+      "blurb": "A small Pok\u00e9mon build that makes an easy stocking stuffer for young Trainers.",
       "badge": "Stocking stuffer",
       "source": "9to5Toys"
     },
     {
-      "asin": "B0BSRD2CXY",
+      "asin": "B0GHYFH499",
       "section": "lego",
-      "title": "LEGO Technic NASA Mars Rover Perseverance (42158)",
-      "blurb": "A detailed Mars rover model with app-based learning content.",
-      "badge": "STEM build",
+      "title": "LEGO Pok\u00e9mon SMART Play: Training House with Pikachu (72164)",
+      "blurb": "The all-in-one Pok\u00e9mon starter set that includes a SMART Brick for interactive play.",
+      "badge": "Starter set",
       "source": "9to5Toys"
     },
     {
-      "asin": "B0DRW88QG9",
+      "asin": "B0FMYXQVSQ",
       "section": "lego",
-      "title": "LEGO Christmas Table Decoration (40743)",
-      "blurb": "A brick-built holiday centerpiece for the dinner table.",
-      "badge": "Holiday build",
-      "source": "Rally Takes the Train"
+      "title": "LEGO Pok\u00e9mon Eevee (72151)",
+      "blurb": "A display-ready Eevee model for older Pok\u00e9mon fans.",
+      "badge": "Display build",
+      "source": "9to5Toys"
+    },
+    {
+      "asin": "B0DF81PBXK",
+      "section": "lego",
+      "title": "LEGO Fortnite Battle Bus (77073)",
+      "blurb": "The iconic Fortnite bus in brick form, with a balloon and minifigures, ages 10+.",
+      "badge": "Tween pick",
+      "source": "9to5Toys"
+    },
+    {
+      "asin": "B0FMSBP2TL",
+      "section": "lego",
+      "title": "LEGO Star Wars Grogu's Homestead (75443)",
+      "blurb": "A small Mandalorian build with Grogu, sized for younger Star Wars fans ages 4+.",
+      "badge": "Little builders",
+      "source": "Brickset"
+    },
+    {
+      "asin": "B0FMYWMB4X",
+      "section": "lego",
+      "title": "LEGO Star Wars SMART Play: Luke's Landspeeder (75420)",
+      "blurb": "Luke's classic landspeeder, compatible with LEGO SMART Play.",
+      "badge": "Star Wars",
+      "source": "Brickset"
+    },
+    {
+      "asin": "B0FMYWPSL7",
+      "section": "lego",
+      "title": "LEGO Star Wars SMART Play: Yoda's Hut and Jedi Training (75422)",
+      "blurb": "Dagobah training scenes with Yoda's hut for imaginative Jedi play.",
+      "badge": "Star Wars",
+      "source": "Brickset"
+    },
+    {
+      "asin": "B0FMS9J4BS",
+      "section": "lego",
+      "title": "LEGO Disney Princess Mini Belle & Tiana with Castle (43291)",
+      "blurb": "A mini castle build with Belle and Tiana for Disney fans ages 5+.",
+      "badge": "Disney pick",
+      "source": "Brickset"
+    },
+    {
+      "asin": "B0G2T3J4M3",
+      "section": "lego",
+      "title": "LEGO Marvel Fantastic Four H.E.R.B.I.E. (76339)",
+      "blurb": "The Fantastic Four's robot sidekick as a buildable display model, ages 10+.",
+      "badge": "Marvel pick",
+      "source": "Brickset"
+    },
+    {
+      "asin": "B00NHQFA1I",
+      "section": "lego",
+      "title": "LEGO Classic Medium Creative Brick Box (10696)",
+      "blurb": "A bin of colorful classic bricks for open-ended building, ages 4 to 99.",
+      "badge": "Open-ended play",
+      "source": "Black Friday Is Here"
+    },
+    {
+      "asin": "B0FMS7XL6Q",
+      "section": "lego",
+      "title": "LEGO Speed Champions Ferrari SF90 XX Stradale (77254)",
+      "blurb": "A detailed Ferrari supercar build for young car fans ages 9+.",
+      "badge": "Car fans",
+      "source": "Black Friday Is Here"
+    },
+    {
+      "asin": "B0GJTFXNRX",
+      "section": "tech",
+      "title": "Apple AirTag (2nd Generation)",
+      "blurb": "Apple's newest tracker for keys, bags, and luggage, an easy stocking stuffer.",
+      "badge": "Stocking stuffer",
+      "source": "Tom's Guide"
+    },
+    {
+      "asin": "B0CTNWKGM2",
+      "section": "tech",
+      "title": "JBL Go 4 Portable Bluetooth Speaker",
+      "blurb": "A pocket-size waterproof speaker with big JBL sound for travel and the backyard.",
+      "badge": "Gift under budget",
+      "source": "Tom's Guide"
+    },
+    {
+      "asin": "B0F3BC8661",
+      "section": "tech",
+      "title": "Blink Mini 2K+ Indoor Camera",
+      "blurb": "A compact plug-in camera for keeping an eye on the house, pets, or a nursery.",
+      "badge": "Smart home",
+      "source": "Tom's Guide"
     },
     {
       "asin": "B0D4Z9C562",
       "section": "tech",
       "title": "Bose QuietComfort Wireless Noise Cancelling Headphones",
-      "blurb": "Over-ear noise cancelling with Quiet and Aware modes and long battery life.",
-      "badge": "Headphones",
+      "blurb": "Comfortable over-ear headphones with Bose noise cancelling for flights and commutes.",
+      "badge": "Top gift",
       "source": "Tom's Guide"
     },
     {
       "asin": "B0HGHB3V16",
       "section": "tech",
       "title": "Nintendo Switch 2 + Mario Kart World Bundle",
-      "blurb": "The Switch 2 console bundled with Mario Kart World for family game nights.",
+      "blurb": "The Switch 2 console bundled with Mario Kart World for family racing nights.",
       "badge": "Big gift",
       "source": "Tom's Guide"
     },
     {
-      "asin": "B0FQFB8FMG",
+      "asin": "B0DQD35SQ4",
       "section": "tech",
-      "title": "Apple AirPods Pro 3",
-      "blurb": "Active noise cancellation, rich sound, and a comfortable fit.",
-      "badge": "Top deal",
-      "source": "New York Post"
+      "title": "INIU Mini 10000mAh 45W Portable Charger",
+      "blurb": "A small, flight-safe power bank that fast-charges phones on the go.",
+      "badge": "Travel essential",
+      "source": "Tom's Guide"
     },
     {
-      "asin": "B0GJTXVN9Z",
+      "asin": "B0DCH8VDXF",
       "section": "tech",
-      "title": "Apple AirTag (4-Pack)",
-      "blurb": "Keep track of keys, bags, and luggage with Find My.",
+      "title": "Apple EarPods with USB-C Plug",
+      "blurb": "Simple wired Apple earbuds with a built-in remote for USB-C phones and iPads.",
       "badge": "Stocking stuffer",
+      "source": "9to5Toys"
+    },
+    {
+      "asin": "B0DF44RTTP",
+      "section": "tech",
+      "title": "Roku Ultra 4K Streaming Player",
+      "blurb": "Roku's top streamer with Wi-Fi 6, Dolby Vision, and a backlit rechargeable remote.",
+      "badge": "Streaming pick",
       "source": "Tom's Guide"
     },
     {
-      "asin": "B0H7BYWCNG",
+      "asin": "B0HPC1JLCQ",
       "section": "tech",
-      "title": "Anker Nano Charger Neo",
-      "blurb": "A tiny fast charger with a folding plug that fits tight spaces.",
-      "badge": "Charging",
+      "title": "Apple iPad mini (A20 Pro)",
+      "blurb": "The newest iPad mini with an 8.5-inch OLED display in a take-anywhere size.",
+      "badge": "Tablet pick",
       "source": "Tom's Guide"
     },
     {
-      "asin": "B0D8PYWHZR",
+      "asin": "B07YPB8TBS",
       "section": "tech",
-      "title": "Anker MagGo UFO 3-in-1 Charger",
-      "blurb": "Charges phone, watch, and earbuds, then folds into a small travel case.",
-      "badge": "Charging",
+      "title": "Ring Solar Pathlight",
+      "blurb": "A motion-sensing solar path light that brightens walkways without wiring.",
+      "badge": "Outdoor tech",
       "source": "Tom's Guide"
     },
     {
-      "asin": "B08LN3C7WK",
+      "asin": "B0HJ9ZXCSD",
       "section": "tech",
-      "title": "Kasa Smart Plug Mini",
-      "blurb": "Schedule lamps and small appliances from your phone or by voice.",
-      "badge": "Smart home",
+      "title": "Apple Watch Series 12 (GPS, 42mm)",
+      "blurb": "Apple's latest smartwatch for fitness, health tracking, and notifications.",
+      "badge": "Wearable pick",
       "source": "Tom's Guide"
     },
     {
-      "asin": "B0F7Z4QZTT",
+      "asin": "B0F8QYGR9D",
       "section": "tech",
-      "title": "Amazon Fire TV Stick 4K Plus (Wi-Fi 6)",
-      "blurb": "Faster 4K streaming with Wi-Fi 6 support.",
-      "badge": "Streaming",
-      "source": "New York Post"
+      "title": "Garmin Forerunner 570 GPS Running Smartwatch",
+      "blurb": "A bright, advanced GPS running and triathlon watch for the athlete on your list.",
+      "badge": "Fitness pick",
+      "source": "Tom's Guide"
     },
     {
-      "asin": "B09B8V1LZ3",
-      "section": "tech",
-      "title": "Amazon Echo Dot",
-      "blurb": "A compact smart speaker for music, timers, and Alexa.",
-      "badge": "Smart speaker",
-      "source": "New York Post"
-    },
-    {
-      "asin": "B0C9V811L6",
-      "section": "tech",
-      "title": "Skylight Calendar",
-      "blurb": "A touchscreen family calendar and chore chart for the kitchen.",
-      "badge": "Family organizer",
-      "source": "New York Post"
-    },
-    {
-      "asin": "B0DK3XZ1CH",
-      "section": "tech",
-      "title": "Apple iPad mini (A17 Pro)",
-      "blurb": "A small, powerful tablet for reading, games, and notes on the go.",
-      "badge": "Tablet",
-      "source": "New York Post"
-    },
-    {
-      "asin": "B0DN7GYYV2",
-      "section": "tech",
-      "title": "Amazon Alexa Tablet 11",
-      "blurb": "A roomy Alexa-powered tablet for streaming, reading, and video calls.",
-      "badge": "Tablet",
-      "source": "Country Living"
-    },
-    {
-      "asin": "B0C3PQHGR7",
+      "asin": "B00IJ0ALYS",
       "section": "tools",
-      "title": "DeWalt 20V Max Drill and Impact Driver Kit (DCK277D2)",
-      "blurb": "A brushless drill and impact driver combo with two batteries and a bag.",
-      "badge": "Combo kit",
-      "source": "Bob Vila"
+      "title": "DeWalt 20V Max Drill and Impact Driver Combo Kit (DCK240C2)",
+      "blurb": "The classic starter combo with two batteries, a charger, and a bag.",
+      "badge": "Starter kit",
+      "source": "Tool Army"
     },
     {
-      "asin": "B0GR1K5HK1",
+      "asin": "B0C3TGRLLM",
       "section": "tools",
-      "title": "DeWalt 20V Max 3-Tool Brushless Combo Kit",
-      "blurb": "A drill, impact driver, and oscillating tool on one battery platform.",
-      "badge": "Starter set",
-      "source": "Bob Vila"
+      "title": "DeWalt 20V Max Brushless Compact Drill/Driver Kit (DCD777D1)",
+      "blurb": "A compact brushless drill with battery and charger, an easy way into DeWalt 20V.",
+      "badge": "Brushless",
+      "source": "Tool Army"
     },
     {
-      "asin": "B0BV17VLYG",
+      "asin": "B0GD29YCTW",
       "section": "tools",
-      "title": "DeWalt 20V Max 1/4-Inch Impact Driver Kit",
-      "blurb": "A compact impact driver with battery and charger for driving screws fast.",
-      "badge": "Impact driver",
-      "source": "Bob Vila"
+      "title": "DeWalt 20V Max Battery 4-Pack (DCB235-4)",
+      "blurb": "Two 5.0Ah and two 2.0Ah batteries for anyone already on DeWalt 20V Max.",
+      "badge": "Battery stock-up",
+      "source": "Tool Army"
     },
     {
-      "asin": "B082G2ZZKH",
+      "asin": "B09YY1WTHJ",
       "section": "tools",
-      "title": "DeWalt 20V Max 4.0Ah Compact Battery",
-      "blurb": "A spare battery for anyone already on the DeWalt 20V Max platform.",
-      "badge": "Battery",
-      "source": "Bob Vila"
+      "title": "DeWalt 20V Max USB-C Charging Kit (DCB094K)",
+      "blurb": "Charges DeWalt batteries and turns them into a USB-C power source for devices.",
+      "badge": "Truck essential",
+      "source": "Tool Army"
+    },
+    {
+      "asin": "B079VJMH6T",
+      "section": "tools",
+      "title": "DeWalt 21-Piece Black and Gold Drill Bit Set (DWA1181)",
+      "blurb": "Split-point bits from 1/16 to 1/2 inch, a handy stocking stuffer for DIYers.",
+      "badge": "Stocking stuffer",
+      "source": "Tool Army"
+    },
+    {
+      "asin": "B0FBMN6J8F",
+      "section": "tools",
+      "title": "Milwaukee M12 Subcompact Brushless Impact Driver (3450-20)",
+      "blurb": "A tiny M12 impact driver for cabinets and tight spots (bare tool).",
+      "badge": "Compact power",
+      "source": "Tool Army"
     },
     {
       "asin": "B004WBFERM",
       "section": "tools",
       "title": "Milwaukee M12 Cordless Rotary Tool",
-      "blurb": "A compact cordless rotary tool for cutting, sanding, and polishing.",
-      "badge": "Rotary tool",
+      "blurb": "A cordless rotary tool for cutting, sanding, and detail work on M12 batteries.",
+      "badge": "Detail work",
       "source": "TrackPin"
     },
     {
-      "asin": "B07H7SH6HC",
+      "asin": "B001DYFISG",
       "section": "tools",
-      "title": "Milwaukee M12 Cut-Off Tool (2522-20, Bare Tool)",
-      "blurb": "A compact 12V cut-off tool for metal, tile, and plastic.",
-      "badge": "Tool only",
+      "title": "Kreg K4 Pocket Hole Jig",
+      "blurb": "A woodworking favorite for strong, hidden pocket-hole joints in DIY furniture.",
+      "badge": "Workshop pick",
       "source": "TrackPin"
     },
     {
-      "asin": "B079NPMJQ1",
+      "asin": "B01BHJE0J4",
       "section": "tools",
-      "title": "Milwaukee M18 FUEL 7-1/4 in. Circular Saw (2732-20)",
-      "blurb": "A powerful cordless circular saw for framing and sheet goods.",
-      "badge": "Tool only",
-      "source": "TrackPin"
+      "title": "DeWalt 192-Piece Mechanics Tool Set",
+      "blurb": "SAE and metric sockets and ratchets in 1/4, 3/8, and 1/2-inch drive with a hard case.",
+      "badge": "Garage essential",
+      "source": "Black Friday Is Here"
     },
     {
-      "asin": "B000X4KNTG",
+      "asin": "B0CNKXHGZT",
       "section": "tools",
-      "title": "Knipex Cobra Pliers 3-Piece Set",
-      "blurb": "Self-locking water pump pliers in three handy sizes.",
-      "badge": "Hand tools",
-      "source": "Bob Vila"
+      "title": "Craftsman 262-Piece Mechanics Tool Set with VersaStack Box",
+      "blurb": "A big socket and hand tool set packed in a 3-drawer stackable box.",
+      "badge": "Big set",
+      "source": "Black Friday Is Here"
     },
     {
-      "asin": "B00C625KVE",
+      "asin": "B005EXOKKE",
       "section": "tools",
-      "title": "Black+Decker 20V Max Drill and 68-Piece Home Project Kit",
-      "blurb": "A cordless drill plus a full set of basics for around the house.",
-      "badge": "Starter kit",
-      "source": "Bob Vila"
+      "title": "Knipex 5-Inch Cobra Water Pump Pliers",
+      "blurb": "Pocket-size Cobra pliers with push-button adjustment, a great stocking stuffer.",
+      "badge": "Stocking stuffer",
+      "source": "Black Friday Is Here"
     },
     {
-      "asin": "B0BCTNCR2G",
+      "asin": "B00O13K9JY",
       "section": "tools",
-      "title": "Bosch 18V Drill Driver and Impact Driver Combo Kit (GXL18V-27B22)",
-      "blurb": "A two-tool kit with batteries for everyday drilling and driving.",
-      "badge": "Combo kit",
-      "source": "Bob Vila"
+      "title": "Black+Decker 4V Max Cordless Screwdriver with Picture-Hanging Kit",
+      "blurb": "A light cordless screwdriver plus hardware for hanging holiday decor and frames.",
+      "badge": "Homeowner pick",
+      "source": "Black Friday Is Here"
     },
     {
-      "asin": "B0B92GRBW8",
-      "section": "tools",
-      "title": "Craftsman V20 RP Brushless Drill and Impact Driver Combo Kit",
-      "blurb": "A brushless drill and impact driver pair for home projects.",
-      "badge": "Combo kit",
-      "source": "Bob Vila"
-    },
-    {
-      "asin": "B01IFSX9M4",
-      "section": "tools",
-      "title": "DeWalt 23-Piece 1/2-Inch Impact Socket Set with Ratchet",
-      "blurb": "Impact-rated sockets and a ratchet in a sturdy case.",
-      "badge": "Hand tools",
-      "source": "Bob Vila"
-    },
-    {
-      "asin": "B0G5411HYQ",
-      "section": "bath",
-      "title": "Philips Sonicare 6500 Rechargeable Electric Toothbrush",
-      "blurb": "A pressure-sensing sonic toothbrush with an app and long battery life.",
-      "badge": "Oral care",
-      "source": "TrackPin"
-    },
-    {
-      "asin": "B0GQWSKBLD",
-      "section": "bath",
-      "title": "Philips Sonicare 5950 Rechargeable Electric Toothbrush",
-      "blurb": "A sonic toothbrush with a pressure sensor and two brush heads.",
-      "badge": "Oral care",
-      "source": "9to5Toys"
-    },
-    {
-      "asin": "B0G67636H9",
-      "section": "bath",
-      "title": "Philips Sonicare 7300 Rechargeable Electric Toothbrush, 3 Brush Heads",
-      "blurb": "A step-up Sonicare with three brush heads included.",
-      "badge": "Oral care",
-      "source": "9to5Toys"
-    },
-    {
-      "asin": "B09LD7WRVS",
+      "asin": "B0H46YSXY4",
       "section": "bath",
       "title": "Philips Sonicare 4100 Rechargeable Electric Toothbrush",
-      "blurb": "An easy first electric toothbrush with a built-in timer.",
-      "badge": "Budget pick",
-      "source": "9to5Toys"
+      "blurb": "An easy step up to sonic brushing with a pressure sensor and 2-minute timer.",
+      "badge": "Oral care",
+      "source": "Black Friday Is Here"
     },
     {
-      "asin": "B09LSJ4JC8",
+      "asin": "B0G3QTSV56",
       "section": "bath",
-      "title": "Philips Sonicare Power Flosser 3000",
-      "blurb": "A countertop water flosser with two nozzles for a cleaner smile.",
-      "badge": "Flosser",
-      "source": "9to5Toys"
+      "title": "Philips Sonicare 6700 Rechargeable Electric Toothbrush, 3 Brush Heads",
+      "blurb": "A pressure-sensing Sonicare with three brush heads and a travel case.",
+      "badge": "Oral care",
+      "source": "Black Friday Is Here"
     },
     {
-      "asin": "B0FLYHF56Y",
+      "asin": "B0G3QTZV2L",
       "section": "bath",
-      "title": "Philips Sonicare Compact Flosser 1000",
-      "blurb": "A compact water flosser with three modes for small bathrooms.",
-      "badge": "Flosser",
-      "source": "9to5Toys"
+      "title": "Philips Sonicare 6500 Rechargeable Electric Toothbrush, 2 Brush Heads",
+      "blurb": "A connected Sonicare with a visual pressure sensor and travel case.",
+      "badge": "Oral care",
+      "source": "Black Friday Is Here"
     },
     {
-      "asin": "B09WDL7T3G",
+      "asin": "B01GNVF8BK",
       "section": "bath",
-      "title": "LANE LINEN 100% Cotton Bath Towel Set, 24 Pieces",
-      "blurb": "A big quick-dry cotton towel bundle to refresh the whole bathroom.",
-      "badge": "Towel bundle",
+      "title": "Waterpik Cordless Advanced Water Flosser",
+      "blurb": "A rechargeable, portable water flosser with three settings and four tips.",
+      "badge": "Flossing upgrade",
+      "source": "Black Friday Is Here"
+    },
+    {
+      "asin": "B0GL3BZNS6",
+      "section": "bath",
+      "title": "Waterpik Cordless 1100 Rechargeable Water Flosser",
+      "blurb": "A travel-friendly cordless flosser that's handy for braces and bridges.",
+      "badge": "Travel pick",
+      "source": "Black Friday Is Here"
+    },
+    {
+      "asin": "B072YVWBXH",
+      "section": "bath",
+      "title": "Aquasonic Black Series Electric Toothbrush",
+      "blurb": "An ADA-accepted sonic toothbrush that comes with 8 brush heads and a travel case.",
+      "badge": "Value pick",
+      "source": "Black Friday Is Here"
+    },
+    {
+      "asin": "B07DNR6TKM",
+      "section": "bath",
+      "title": "TAO Clean Sonic Toothbrush with UV Cleaning Station",
+      "blurb": "A sonic toothbrush with a UV-C cleaning and charging base.",
+      "badge": "Gift-worthy",
+      "source": "TrackPin"
+    },
+    {
+      "asin": "B083V8KRL4",
+      "section": "bath",
+      "title": "American Soft Linen 600 GSM Turkish Cotton 6-Piece Towel Set",
+      "blurb": "Soft Turkish cotton bath towels, hand towels, and washcloths in one set.",
+      "badge": "Towel refresh",
+      "source": "Black Friday Is Here"
+    },
+    {
+      "asin": "B0851PPGNG",
+      "section": "bath",
+      "title": "White Classic Luxury Bath Sheets, 2-Pack",
+      "blurb": "Extra-large 35x70 Turkish cotton bath sheets for a spa-style wrap.",
+      "badge": "Plush pick",
       "source": "Black Friday Is Here",
       "coupon": true
     },
     {
-      "asin": "B01H65F6A0",
+      "asin": "B08LBKXYWF",
       "section": "bath",
-      "title": "American Soft Linen 6-Piece Turkish Cotton Towel Set",
-      "blurb": "Plush Turkish cotton bath, hand, and washcloth towels.",
-      "badge": "Towels",
-      "source": "Black Friday Is Here"
-    },
-    {
-      "asin": "B0F77PX51Z",
-      "section": "bath",
-      "title": "Brooklinen Super-Plush Turkish Cotton Bath Towels",
-      "blurb": "Thick, spa-style Turkish cotton towels.",
-      "badge": "Spa feel",
-      "source": "Good Housekeeping"
-    },
-    {
-      "asin": "B085M44NZ6",
-      "section": "bath",
-      "title": "Clara Clark 3-Piece Memory Foam Bath Mat Set",
-      "blurb": "Soft, non-slip velvet bath mats for the tub, sink, and toilet.",
-      "badge": "Bath mats",
-      "source": "TrackPin"
-    },
-    {
-      "asin": "B0FL1YZZ19",
-      "section": "bath",
-      "title": "HOTO Flexi Cordless Electric Spin Scrubber",
-      "blurb": "A cordless spin scrubber for tubs, tile, and grout.",
-      "badge": "Cleaning",
-      "source": "Good Housekeeping"
-    },
-    {
-      "asin": "B011HAW9NC",
-      "section": "bath",
-      "title": "Pumice Stone Toilet Bowl Cleaner with Handle, 2-Pack",
-      "blurb": "A handled pumice stone that lifts tough rings and stains.",
-      "badge": "Cleaning",
-      "source": "Good Housekeeping",
+      "title": "Tens Towels 8-Piece Cotton Towel Set",
+      "blurb": "XL bath towels, hand towels, and washcloths that dry quickly.",
+      "badge": "Quick-dry",
+      "source": "Black Friday Is Here",
       "coupon": true
     },
     {
-      "asin": "B0158EQJSY",
+      "asin": "B09FH314SM",
+      "section": "bath",
+      "title": "LANE LINEN 16-Piece Cotton Bath Towel Set",
+      "blurb": "A big towel set that stocks a whole family bathroom or guest bath.",
+      "badge": "Family size",
+      "source": "Black Friday Is Here"
+    },
+    {
+      "asin": "B0145VC5YS",
+      "section": "bath",
+      "title": "Moen Engage Handheld Showerhead",
+      "blurb": "A spot-resist brushed nickel handheld showerhead for an easy bathroom upgrade.",
+      "badge": "Shower upgrade",
+      "source": "Black Friday Is Here"
+    },
+    {
+      "asin": "B0F3XL19JW",
       "section": "decor",
-      "title": "Bedsure Sherpa Fleece Throw Blanket",
-      "blurb": "A cozy reversible sherpa throw for the couch.",
+      "title": "Govee RGBIC Floor Lamp Basic",
+      "blurb": "A color-changing smart corner lamp that works with Alexa for cozy movie nights.",
+      "badge": "Smart lighting",
+      "source": "Black Friday Is Here"
+    },
+    {
+      "asin": "B0GQT4YJ5F",
+      "section": "decor",
+      "title": "Govee Floor Lamp 3",
+      "blurb": "A bright Matter-compatible standing lamp with adjustable white and color light.",
+      "badge": "Smart lighting",
+      "source": "Black Friday Is Here"
+    },
+    {
+      "asin": "B0D41XL87F",
+      "section": "decor",
+      "title": "Govee RGBIC Smart Table Lamp 2",
+      "blurb": "A touch-control bedside lamp with color scenes for kids' rooms and nightstands.",
+      "badge": "Bedside glow",
+      "source": "Black Friday Is Here"
+    },
+    {
+      "asin": "B07R9FZHLQ",
+      "section": "decor",
+      "title": "Globe Electric 72-Inch Floor Lamp with Reading Light",
+      "blurb": "A torchiere floor lamp with an adjustable reading light for living rooms.",
+      "badge": "Reading nook",
+      "source": "Black Friday Is Here"
+    },
+    {
+      "asin": "B0158EQE2K",
+      "section": "decor",
+      "title": "Bedsure GentleSoft Sherpa Fleece Throw Blanket",
+      "blurb": "A thick, warm sherpa throw that makes an easy, cozy gift.",
+      "badge": "Cozy gift",
+      "source": "Good Housekeeping"
+    },
+    {
+      "asin": "B0HLDXR6MY",
+      "section": "decor",
+      "title": "Beautyrest Reversible Heated Throw",
+      "blurb": "A plush sherpa heated throw for chilly evenings on the couch.",
       "badge": "Cozy pick",
-      "source": "Rally Takes the Train"
-    },
-    {
-      "asin": "B07X3BX7WM",
-      "section": "decor",
-      "title": "Bedsure Faux Fur Sherpa Throw Blanket",
-      "blurb": "A shaggy faux fur throw with a sherpa back.",
-      "badge": "Cozy pick",
-      "source": "Rally Takes the Train"
-    },
-    {
-      "asin": "B07FDLJKHJ",
-      "section": "decor",
-      "title": "Eddie Bauer Ultra Soft Plush Throw",
-      "blurb": "A lightweight plush throw that layers easily on a bed or sofa.",
-      "badge": "Layering",
-      "source": "Rally Takes the Train"
-    },
-    {
-      "asin": "B0GC7J2LVH",
-      "section": "decor",
-      "title": "Bedsure Red Throw Blanket",
-      "blurb": "A soft red throw that adds a festive pop to any room.",
-      "badge": "Holiday color",
-      "source": "Rally Takes the Train"
-    },
-    {
-      "asin": "B075K78Y5L",
-      "section": "decor",
-      "title": "MIULEE Velvet Pillow Covers, Burgundy, 2-Pack",
-      "blurb": "Rich velvet covers for a quick seasonal sofa refresh.",
-      "badge": "Pillows",
-      "source": "Rally Takes the Train"
-    },
-    {
-      "asin": "B0BKSJVMC7",
-      "section": "decor",
-      "title": "MIULEE Corduroy Pillow Covers, Dark Green",
-      "blurb": "Textured corduroy covers in a deep winter green.",
-      "badge": "Pillows",
-      "source": "Rally Takes the Train"
-    },
-    {
-      "asin": "B08HRRHT66",
-      "section": "decor",
-      "title": "decorUhome Chenille Pillow Covers, Forest Green, 2-Pack",
-      "blurb": "Soft chenille covers that pair well with holiday throws.",
-      "badge": "Pillows",
-      "source": "Rally Takes the Train"
-    },
-    {
-      "asin": "B0714K41PB",
-      "section": "decor",
-      "title": "Utopia Bedding Throw Pillow Inserts, Set of 4",
-      "blurb": "Fluffy pillow inserts to fill new covers.",
-      "badge": "Basics",
-      "source": "Rally Takes the Train"
-    },
-    {
-      "asin": "B0DHST19D2",
-      "section": "decor",
-      "title": "Loloi Chris Loves Julia Louisa Area Rug",
-      "blurb": "A soft, vintage-look area rug for living rooms and bedrooms.",
-      "badge": "Rug",
-      "source": "Country Living"
+      "source": "Koupon"
     },
     {
       "asin": "B07K1K72Z5",
       "section": "decor",
-      "title": "Loloi II Layla Area Rug, Green",
-      "blurb": "A traditional printed rug with a timeless, worn-in look.",
-      "badge": "Rug",
+      "title": "Loloi Layla Area Rug, Olive/Charcoal",
+      "blurb": "A printed vintage-look rug that adds warmth to living rooms and bedrooms.",
+      "badge": "Rug pick",
       "source": "TrackPin"
     },
     {
       "asin": "B0761WLVCH",
       "section": "decor",
       "title": "Unique Loom Trellis Frieze Area Rug",
-      "blurb": "A plush geometric trellis rug in ivory and gray.",
-      "badge": "Rug",
+      "blurb": "A large geometric trellis rug in ivory and gray for big rooms.",
+      "badge": "Rug pick",
       "source": "TrackPin"
     },
     {
-      "asin": "B0BWJRJYS7",
+      "asin": "B07R1NKD88",
       "section": "decor",
-      "title": "Candle Warmer Lamp",
-      "blurb": "A lamp that melts jar candles from the top for a flame-free glow.",
-      "badge": "Lighting",
-      "source": "Country Living"
+      "title": "nuLOOM Becca Medallion Area Rug",
+      "blurb": "A soft beige medallion rug that works with most decor styles.",
+      "badge": "Rug pick",
+      "source": "TrackPin"
     },
     {
-      "asin": "B00007G309",
-      "section": "kitchen",
-      "title": "KitchenAid Artisan Series 5-Quart Tilt-Head Stand Mixer",
-      "blurb": "The classic stand mixer for holiday cookies, breads, and more.",
-      "badge": "Baking",
-      "source": "Good Housekeeping"
+      "asin": "B09644FTZH",
+      "section": "decor",
+      "title": "Safavieh Adirondack Vintage Medallion Area Rug",
+      "blurb": "A low-pile, kid-friendly vintage medallion rug in ivory and beige.",
+      "badge": "Low pile",
+      "source": "TrackPin"
     },
     {
-      "asin": "B0BRNW7NBK",
-      "section": "kitchen",
-      "title": "KitchenAid 7-Quart Bowl-Lift Stand Mixer",
-      "blurb": "A big-batch bowl-lift mixer for serious bakers.",
-      "badge": "Baking",
-      "source": "Country Living"
+      "asin": "B0C1W773F8",
+      "section": "decor",
+      "title": "Glamativity 4-Pack Black Abstract Metal Wall Art",
+      "blurb": "Minimalist single-line metal wall art for a quick gallery-wall refresh.",
+      "badge": "Wall art",
+      "source": "Black Friday Is Here"
     },
     {
-      "asin": "B00CH9QWOU",
-      "section": "kitchen",
-      "title": "Breville Barista Express Espresso Machine",
-      "blurb": "Grinds, tamps, and pulls espresso, with a steam wand for lattes.",
-      "badge": "Coffee",
-      "source": "Food & Wine"
+      "asin": "B0CTJGJL2T",
+      "section": "decor",
+      "title": "GODONLIF Candle Warmer Lamp with Timer",
+      "blurb": "A dimmable candle warmer that releases scent without an open flame.",
+      "badge": "Flameless glow",
+      "source": "Black Friday Is Here"
     },
     {
-      "asin": "B0DQWC47JN",
+      "asin": "B0CSZ7WBYW",
       "section": "kitchen",
-      "title": "De'Longhi Classic Espresso Machine with Milk Frother",
-      "blurb": "A compact espresso machine with a frother for cappuccinos at home.",
-      "badge": "Coffee",
-      "source": "Good Housekeeping"
+      "title": "Ninja Air Fryer Pro 4-in-1, 5 Qt (AF141)",
+      "blurb": "A compact air fryer that crisps, roasts, reheats, and dehydrates.",
+      "badge": "Best seller",
+      "source": "Tom's Guide"
     },
     {
-      "asin": "B09QV24FFZ",
+      "asin": "B00939FV8K",
       "section": "kitchen",
-      "title": "Ninja CREAMi 7-in-1 Ice Cream Maker",
-      "blurb": "Turns frozen bases into ice cream, sorbet, and milkshakes.",
-      "badge": "Treats",
-      "source": "New York Post"
+      "title": "Ninja Blender Pro+ 1100W (BL660)",
+      "blurb": "A 72 oz blender with two to-go cups for smoothies and frozen drinks.",
+      "badge": "Blender pick",
+      "source": "Tom's Guide"
     },
     {
-      "asin": "B0C33CHG99",
+      "asin": "B07S98411N",
       "section": "kitchen",
-      "title": "Cosori TurboBlaze 6-Qt Air Fryer",
-      "blurb": "A fast, compact air fryer for crispy weeknight dinners.",
+      "title": "Ninja Fresh Brew 12-Cup Coffee Maker (CE251)",
+      "blurb": "A programmable drip coffee maker with classic and rich brew styles.",
+      "badge": "Coffee pick",
+      "source": "Tom's Guide"
+    },
+    {
+      "asin": "B0B358VDZJ",
+      "section": "kitchen",
+      "title": "Ninja Belgian Waffle Maker Pro (BW1001)",
+      "blurb": "A vertical waffle maker for holiday brunches with five shade settings.",
+      "badge": "Brunch pick",
+      "source": "Tom's Guide"
+    },
+    {
+      "asin": "B07VHFMZHJ",
+      "section": "kitchen",
+      "title": "Instant Pot Vortex Plus 6-Qt Air Fryer",
+      "blurb": "A 6-in-1 stainless air fryer that roasts, bakes, and dehydrates.",
       "badge": "Air fryer",
+      "source": "TrackPin"
+    },
+    {
+      "asin": "B09MZTP44L",
+      "section": "kitchen",
+      "title": "Instant Pot 6-Qt 9-in-1 Pressure Cooker",
+      "blurb": "A quiet multicooker for slow cooking, rice, steaming, and yogurt.",
+      "badge": "Weeknight helper",
+      "source": "TrackPin"
+    },
+    {
+      "asin": "B07JVD78TT",
+      "section": "kitchen",
+      "title": "Breville Bambino Plus Espresso Machine",
+      "blurb": "A compact espresso maker with automatic milk frothing for lattes at home.",
+      "badge": "Coffee lover gift",
+      "source": "Tom's Guide"
+    },
+    {
+      "asin": "B00005UP2K",
+      "section": "kitchen",
+      "title": "KitchenAid Artisan 5-Qt Tilt-Head Stand Mixer",
+      "blurb": "The classic KitchenAid mixer for holiday baking, with a pouring shield.",
+      "badge": "Baking pick",
       "source": "Good Housekeeping"
     },
     {
-      "asin": "B00VA5H8AY",
+      "asin": "B009JXPS6U",
       "section": "kitchen",
-      "title": "Le Creuset Enameled Cast Iron Round Dutch Oven",
-      "blurb": "A heirloom Dutch oven for soups, stews, and braises.",
-      "badge": "Cookware",
-      "source": "Country Living"
+      "title": "Cuisinart MultiClad Pro 12-Piece Stainless Cookware Set",
+      "blurb": "Tri-ply stainless pots and pans that go from stovetop to oven.",
+      "badge": "Cookware set",
+      "source": "Koupon"
     },
     {
-      "asin": "B0BPQ3GB5H",
+      "asin": "B00GIBKC3K",
       "section": "kitchen",
-      "title": "YETI Rambler 42 oz Straw Mug",
-      "blurb": "An insulated mug with a handle and straw lid that keeps drinks cold.",
-      "badge": "Drinkware",
+      "title": "Cuisinart 15-Piece Stainless Steel Knife Block Set",
+      "blurb": "A full knife block with steak knives, shears, and a sharpening steel.",
+      "badge": "Knife set",
+      "source": "Koupon"
+    },
+    {
+      "asin": "B08XLDWJYV",
+      "section": "kitchen",
+      "title": "Caraway 12-Piece Non-Stick Ceramic Cookware Set",
+      "blurb": "Ceramic-coated pots and pans with lids and storage organizers.",
+      "badge": "Stylish cookware",
       "source": "Good Housekeeping"
     },
     {
-      "asin": "B07X1TMQ34",
+      "asin": "B0DDVT8PQY",
       "section": "kitchen",
-      "title": "Rubbermaid Food Storage Container Set",
-      "blurb": "Leak-resistant containers for leftovers and meal prep.",
-      "badge": "Storage",
+      "title": "YETI Rambler 42 oz Tumbler with Handle",
+      "blurb": "An insulated straw tumbler that keeps drinks cold all day.",
+      "badge": "Gift pick",
       "source": "Good Housekeeping"
     },
     {
-      "asin": "B0DXN1Y9WK",
-      "section": "kitchen",
-      "title": "Premium Reusable Silicone Stretch Lids",
-      "blurb": "Stretchy lids that seal bowls and cans without plastic wrap.",
-      "badge": "Storage",
-      "source": "Good Housekeeping"
-    },
-    {
-      "asin": "B07PZF3QS3",
-      "section": "kitchen",
-      "title": "KitchenAid All Purpose Kitchen Shears",
-      "blurb": "Sharp, sturdy shears for herbs, poultry, and packaging.",
-      "badge": "Gadget",
-      "source": "New York Post"
-    },
-    {
-      "asin": "B0764HS4SL",
-      "section": "kitchen",
-      "title": "Fullstar Pro 4-in-1 Vegetable Chopper and Spiralizer",
-      "blurb": "Dice, slice, and spiralize vegetables with less prep time.",
-      "badge": "Gadget",
-      "source": "New York Post"
-    },
-    {
-      "asin": "B0011YW8L8",
+      "asin": "B0GL7Z2V6R",
       "section": "holiday",
-      "title": "Balsam Hill 6.5 ft Classic Blue Spruce Artificial Christmas Tree",
-      "blurb": "A realistic unlit spruce with full branches for your own lights.",
-      "badge": "Tree",
-      "source": "New York Post"
+      "title": "Valery Madelyn 108-Piece Candy Cane Ornament Set",
+      "blurb": "Shatterproof red, green, and white ornaments and candy canes for a full tree.",
+      "badge": "Tree trimming",
+      "source": "Koupon"
     },
     {
-      "asin": "B08LZ6PXPH",
+      "asin": "B07VVMV2V9",
       "section": "holiday",
-      "title": "Yaheetech 6 ft Pre-Lit Snow Flocked Christmas Tree",
-      "blurb": "A snowy-look tree that comes pre-lit for easy setup.",
-      "badge": "Tree",
-      "source": "Rally Takes the Train"
+      "title": "Klikel Glass Icicle Ornaments, 36 Pieces",
+      "blurb": "Clear glass icicles in two lengths that sparkle against tree lights.",
+      "badge": "Sparkle",
+      "source": "Koupon"
     },
     {
-      "asin": "B003MAEC1I",
+      "asin": "B00LKRMWEY",
       "section": "holiday",
-      "title": "National Tree Company 9 ft Pre-Lit Carolina Pine Garland",
-      "blurb": "A pre-lit garland for mantels, stairs, and doorways.",
-      "badge": "Garland",
-      "source": "Rally Takes the Train"
+      "title": "National Tree Company 9 ft Pre-Lit Crestwood Spruce Garland",
+      "blurb": "A pre-lit spruce garland for mantels, doorways, and staircases.",
+      "badge": "Mantel pick",
+      "source": "Koupon"
     },
     {
-      "asin": "B00EJ2DAX4",
+      "asin": "B08CY2ZMQ1",
       "section": "holiday",
-      "title": "National Tree Company 24-Inch Pre-Lit Flocked Wreath",
-      "blurb": "A snowy pre-lit wreath for the front door.",
-      "badge": "Wreath",
-      "source": "Rally Takes the Train"
+      "title": "Gold Tree Topper with Rotating Snowflake Projector",
+      "blurb": "A gold star topper that projects rotating snowflakes across the ceiling.",
+      "badge": "Kid favorite",
+      "source": "Koupon"
     },
     {
-      "asin": "B0GL85LYJC",
+      "asin": "B07XJRCX3J",
       "section": "holiday",
-      "title": "Valery Madelyn Christmas Ornament Set, 100 Count",
-      "blurb": "A big coordinated ornament set to fill the whole tree.",
-      "badge": "Ornaments",
-      "source": "Rally Takes the Train"
+      "title": "Best Choice Products 6 ft Pre-Lit Twinkling Christmas Tree",
+      "blurb": "A pre-lit spruce with twinkle and slow-fade LED modes and hinged branches.",
+      "badge": "Tree pick",
+      "source": "Black Friday Is Here"
     },
     {
-      "asin": "B00ZPW6JJY",
+      "asin": "B07K4FC32F",
       "section": "holiday",
-      "title": "Snow Pals 12-Piece Ornament Set",
-      "blurb": "A cheerful set of snowman ornaments for the tree.",
-      "badge": "Ornaments",
-      "source": "Good Housekeeping"
+      "title": "Best Choice Products 6 ft Pre-Lit Flocked Christmas Tree",
+      "blurb": "A snowy flocked tree with 250 twinkling LED lights.",
+      "badge": "Snowy look",
+      "source": "Black Friday Is Here"
     },
     {
-      "asin": "B0H5W8DR5K",
+      "asin": "B0FTGDP6TD",
       "section": "holiday",
-      "title": "Brightown Smart Twinkle Christmas Tree Lights, 200 LED",
-      "blurb": "App-controlled twinkle lights with color effects.",
-      "badge": "Lights",
-      "source": "Rally Takes the Train"
+      "title": "Best Choice Products 24-Inch Pre-Lit Christmas Wreath",
+      "blurb": "A large lighted fir wreath for the front door.",
+      "badge": "Front door",
+      "source": "Black Friday Is Here"
     },
     {
-      "asin": "B0D455QDR9",
+      "asin": "B07X7H7C7V",
       "section": "holiday",
-      "title": "Govee Christmas Lights 2, 99 ft",
-      "blurb": "Smart string lights with color scenes for tree or porch.",
-      "badge": "Smart lights",
-      "source": "Rally Takes the Train"
+      "title": "PEIDUO 2 ft Lighted Birch Trees, 2-Pack",
+      "blurb": "Battery-powered warm white birch trees with a timer for tabletops and windows.",
+      "badge": "Tabletop glow",
+      "source": "Black Friday Is Here"
     },
     {
-      "asin": "B001P6D5SC",
+      "asin": "B07KCNYMC7",
       "section": "holiday",
-      "title": "Haute Decor MantleClip Stocking Holders, 4-Pack",
-      "blurb": "Clip-on stocking holders that grip the mantel without nails.",
-      "badge": "Stockings",
-      "source": "Rally Takes the Train"
+      "title": "JOYIN 5-Piece Santa Bathroom Decoration Set",
+      "blurb": "A playful Santa bathroom set with seat cover, rugs, and tank cover.",
+      "badge": "Festive fun",
+      "source": "Black Friday Is Here"
     },
     {
-      "asin": "B0H8J573ZN",
+      "asin": "B0B75R26QM",
       "section": "holiday",
-      "title": "Woven Rattan Christmas Tree Collar",
-      "blurb": "A natural rattan collar that hides the tree stand.",
-      "badge": "Tree trim",
-      "source": "Country Living"
+      "title": "National Geographic 2026 Gemstone Advent Calendar",
+      "blurb": "A 24-day countdown with a polished gemstone behind every door.",
+      "badge": "Advent calendar",
+      "source": "Black Friday Is Here"
     },
     {
-      "asin": "B08HB9QJW1",
+      "asin": "B0GJ9V42V9",
       "section": "holiday",
-      "title": "JOYIN Rubber Duck Advent Calendar",
-      "blurb": "Twenty-four little rubber ducks to count down to Christmas.",
-      "badge": "Advent",
-      "source": "Rally Takes the Train"
+      "title": "Little Golden Books Advent Calendar",
+      "blurb": "Twenty-four mini winter holiday books to open one day at a time.",
+      "badge": "Storytime",
+      "source": "Black Friday Is Here"
     },
     {
-      "asin": "B0CG7LGBXG",
+      "asin": "B004ARD4V6",
       "section": "holiday",
-      "title": "Gertmenian Peanuts Snoopy Christmas Doormats, 2-Pack",
-      "blurb": "Festive Snoopy doormats to welcome holiday guests.",
-      "badge": "Porch",
-      "source": "Rally Takes the Train"
+      "title": "WoodWick Fraser Fir Scented Candle",
+      "blurb": "A crackling-wick candle with a fresh-cut Christmas tree scent.",
+      "badge": "Holiday scent",
+      "source": "Koupon"
     }
   ]
 }
