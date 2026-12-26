@@ -1,817 +1,818 @@
 {
   "site_name": "Daily Deal Finds",
   "affiliate_tag": "russmoore-20",
-  "last_updated": "2026-12-25T05:41:46.140118-05:00",
-  "last_updated_label": "Friday, December 25, 2026, 5:41 AM ET",
+  "last_updated": "2026-12-26T05:44:17.551433-05:00",
+  "last_updated_label": "Saturday, December 26, 2026, 5:44 AM ET",
   "sections": [
     {
       "id": "kids",
       "title": "Kids' Toys",
-      "intro": "Today's toy picks: MAGNA-TILES Undersea Adventure and microMAGS travel sets, Hot Wheels Mega Loop Garage, four Melissa & Doug wooden and pretend-play classics, Fisher-Price Imaginext Toy Story train, PicassoTiles mini magnetic tiles, plus family board games from Spin Master, Ravensburger, and Funko."
+      "intro": "Today's toy picks: MAGNA-TILES Coral Reef and Shark Dive sets, four Melissa & Doug pretend-play favorites, Fisher-Price Little People Batman and Imaginext Jurassic World, Crayola Scribble Scrubbie Glow Ocean, plus family games from Hasbro and Ravensburger."
     },
     {
       "id": "lego",
       "title": "LEGO",
-      "intro": "Today's LEGO picks: Star Wars Millennium Falcon, R2-D2, Luke's Red Five X-Wing, and Venator-Class Attack Cruiser, Icons Medieval Town Square, Botanicals Lucky Bamboo and Japanese Red Maple Bonsai, Technic Lamborghini Revuelto, Speed Champions Back to the Future and Toyota Supra, plus Harry Potter and Minecraft."
+      "intro": "Today's LEGO picks: Star Wars Grogu, Luke's Landspeeder, AT-RT Attack, Creative Play Droid Builder, and AT-ST Walker, Harry Potter Hogwarts House Crest, Minecraft The Creeper and Steve's Taiga Adventure, Speed Champions McLaren W1 and F1 ACADEMY, Creator 3-in-1 Retro Gaming Console, and Disney Angel."
     },
     {
       "id": "tech",
       "title": "Tech",
-      "intro": "Today's tech picks: Amazon Echo Dot (newest model), Anker Prime power bank and 100W GaN charger, EcoFlow Qi2.2 MagSafe power bank, Samsung 25W fast charger, Bose SoundLink Flex and Max speakers, Anker Soundcore 2, JBL Authentics 500, Tour One M3, and Live Beam 3, plus Sony WF-C710N earbuds."
+      "intro": "Today's tech picks: Sony WH-1000XM6, WH-1000XM4C, and LinkBuds Fit, Amazon Echo Show 21, Kindle Paperwhite, Kindle Scribe, and Fire HD 8 Kids tablet, Bose SoundLink Flex II and Smart Dolby Atmos Soundbar, plus JBL Charge 6, Flip 6, and Clip 5."
     },
     {
       "id": "tools",
       "title": "Tools",
-      "intro": "Today's tool picks: DEWALT 20V MAX 3-tool combo, XR impact driver, 192-piece mechanics set, and rolling tool bag, Makita 18V brushless drill, Bosch oscillating multi-tool and Blaze laser measure, RYOBI brushless reciprocating saw, CRAFTSMAN 135-piece set, Klein electrical and socket kits, and Dremel 4300."
+      "intro": "Today's tool picks: DEWALT 20V MAX drill/impact combo, XR impact driver, hammer drill kit, and green cross-line laser level, Bosch 18V combo and PROFACTOR hammer drill, CRAFTSMAN V20 drill/impact combo and mechanics sets, Klein Tools laser level and impact socket set, and Dremel's 160-piece EZ Lock kit."
     },
     {
       "id": "bath",
       "title": "Toiletries & Bath",
-      "intro": "Today's bath picks: Oral-B iO Series 8, 5, and 3 plus Vitality electric toothbrushes, Waterpik Aquarius water flosser, Oral-B iO and Philips Sonicare replacement brush heads, Eco Twist and Jessica Simpson cotton towel sets, Utopia and Muddy Mat bath mats, and a 7-pack adhesive shower caddy set."
+      "intro": "Today's bath picks: Oral-B iO9 Genius and iO2 electric toothbrushes, Philips Sonicare ProtectiveClean 5100 and Kids brush heads, Oral-B iO replacement heads, three Waterpik water flossers, Utopia and Elegant Comfort cotton towel sets, SUPERIOR cotton bath mats, and an 8-pack adhesive shower caddy set."
     },
     {
       "id": "decor",
       "title": "Home Decor",
-      "intro": "Today's home decor picks: Adesso walnut tripod, Colby LED, and Duet bronze lamps, NEEWER smart uplighter floor lamp, dimmable electric candle warmer lamp, MONDAY MOOSE velvet pillow covers, Bedsure sherpa and Cloud Bubble throws, a plush faux-fur throw rug, and three framed canvas wall art sets."
+      "intro": "Today's home decor picks: Adesso brass floor lamp, Lavish Home linen-shade floor lamp, Brightech Ivy table lamp, dimmable electric candle warmer lamp, DesignOvation walnut and Growsun round wall mirrors, RUUGME washable area rug, two Bedsure throws, two framed canvas wall art sets, and geometric pillow covers."
     },
     {
       "id": "kitchen",
       "title": "Kitchen & Small Appliances",
-      "intro": "Today's kitchen picks: Ninja Combi 14-in-1 multicooker, Our Place Wonder Oven, Cuisinart and Hamilton Beach air fryer toaster ovens, Cuisinart, KitchenAid, and Ninja coffee makers, Ninja Professional Plus DUO and Blast Max cordless blenders, plus Lodge cast iron Dutch oven and skillet sets."
+      "intro": "Today's kitchen picks: KitchenAid Classic 4.5-quart and Artisan 5-quart stand mixers, 12-cup coffee maker, and hand blender, Ninja Foodi Power Blender and Air Fryer XL, Instant Pot Vortex Plus air fryer and toaster oven, Lodge enameled Dutch oven and cast iron skillets, Caraway ceramic cookware, and Pyrex glass storage."
     },
     {
       "id": "holiday",
       "title": "Holiday Deals",
-      "intro": "Today's Christmas & winter gift picks: STANLEY Quencher ProTour and IceFlow tumblers, YETI Rambler 42 oz and Junior tumblers, two rechargeable hand warmer 2-packs, Exploding Kittens and CATAN Rivals games, a winter soy candle gift set, gingerbread stoneware mug, snowflake sherpa throw, and cozy ornament socks."
+      "intro": "After-Christmas and winter picks: SONGMICS, Hearth & Harbor, ProPik, and rolling tree and ornament storage bags for easy pack-up, OCOOPA rechargeable hand warmers, heated and fleece winter throws, plus Stanley Quencher and Owala FreeSip bottles for the new year."
     }
   ],
   "deals": [
     {
-      "asin": "B0GGTPDVLG",
+      "asin": "B0GGV5GXTL",
       "section": "kids",
-      "title": "MAGNA-TILES Undersea Adventure 58-Piece Magnetic Building Set",
-      "blurb": "Original magnetic construction tiles with ocean-themed pieces and figures for open-ended STEM play.",
+      "title": "MAGNA-TILES Coral Reef 25-Piece Magnetic Construction Set",
+      "blurb": "Original magnetic building tiles with coral reef pieces and ocean accents for imaginative STEM play.",
       "badge": "STEM Toy",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0CX4RLCXW",
+      "asin": "B0GGTLNN66",
       "section": "kids",
-      "title": "MAGNA-TILES microMAGS 26-Piece Travel Magnetic Building Set",
-      "blurb": "Compact travel-sized magnetic tiles in a handy tin for road trips, flights, and restaurant waiting.",
-      "badge": "Travel Toy",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0DR3ZFQC6",
-      "section": "kids",
-      "title": "Hot Wheels Mega Loop Garage Track Set with Car & Helicopter",
-      "blurb": "Multi-level garage playset with a giant stunt loop, elevator lift, die-cast car, and rescue helicopter.",
-      "badge": "Track Set",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B00FZMDAJG",
-      "section": "kids",
-      "title": "Melissa & Doug Magnetic Car Loader Wooden Toy Set with 4 Cars",
-      "blurb": "Sturdy wooden semi-truck with a magnetic crane arm and four numbered wooden race cars for ages 3+.",
-      "badge": "Wooden Toy",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B000VO3GPG",
-      "section": "kids",
-      "title": "Melissa & Doug Heavy-Duty Toy Shopping Cart",
-      "blurb": "Kid-sized metal grocery cart with pivoting front wheels and a fold-out doll seat for pretend store play.",
-      "badge": "Pretend Play",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B00K1XF7OA",
-      "section": "kids",
-      "title": "Melissa & Doug Wooden School Bus with 7 Play Figures",
-      "blurb": "Classic wooden school bus with a flip-open door, stop sign, and seven wooden characters.",
-      "badge": "Wooden Toy",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B07B8YN3SJ",
-      "section": "kids",
-      "title": "Melissa & Doug Feed & Groom Horse Care Play Set",
-      "blurb": "Plush horse with grooming brushes, saddle, horseshoe stickers, and pretend feed accessories.",
-      "badge": "Pretend Play",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0G3XSJWKT",
-      "section": "kids",
-      "title": "Fisher-Price Imaginext Toy Story Woody's Round Up Train",
-      "blurb": "Preschool-friendly rolling train vehicle inspired by Toy Story for imaginative character adventures.",
-      "badge": "Playset",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0CSYLCYTD",
-      "section": "kids",
-      "title": "Spin Master Games Snack-O-Saurus Rex Kids Board Game",
-      "blurb": "Fast-paced dinosaur board game for 2 to 4 players ages 5+ where players dodge the snapping dino tongue.",
-      "badge": "Board Game",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0DT5XD6JJ",
-      "section": "kids",
-      "title": "Ravensburger Fantasy Eye Found It! Hidden Picture Board Game",
-      "blurb": "Cooperative hidden-object search game across illustrated fantasy realms for family game night.",
-      "badge": "Board Game",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B07VQ97FMC",
-      "section": "kids",
-      "title": "PicassoTiles 80-Piece Mini Travel Magnetic Tiles Set",
-      "blurb": "Portable diamond-surface magnetic building blocks for creative 3D engineering on the go.",
+      "title": "MAGNA-TILES Shark Dive 13-Piece Magnetic Construction Set",
+      "blurb": "Compact ocean-themed magnetic tile set that works solo or expands any existing MAGNA-TILES collection.",
       "badge": "STEM Toy",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B09QV8VZWW",
+      "asin": "B004JLNUZI",
       "section": "kids",
-      "title": "Funko Disney A Goofy Movie Family Board Game",
-      "blurb": "Nostalgic cross-country road trip board game for 2 to 4 players ages 7 and up.",
+      "title": "Melissa & Doug Scoop & Stack Ice Cream Magnetic Wooden Playset",
+      "blurb": "Wooden ice cream cones, scoops, and a magnetic scooper for classic pretend-play fun.",
+      "badge": "Pretend Play",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B00CPHX6YI",
+      "section": "kids",
+      "title": "Melissa & Doug 8-Piece Stainless Steel Pots & Pans Play Kitchen Set",
+      "blurb": "Kid-sized stainless steel cookware with colander, lids, utensils, and storage rack for play kitchens.",
+      "badge": "Play Kitchen",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B07X2LXCBJ",
+      "section": "kids",
+      "title": "Melissa & Doug Get Well First Aid Kit 25-Piece Play Set",
+      "blurb": "Hands-on doctor play kit with bandages, thermometer, tweezers, and a snap-shut storage case.",
+      "badge": "Pretend Play",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B00EX5K1GG",
+      "section": "kids",
+      "title": "Melissa & Doug K's Kids Pull-Back Town Soft Vehicle Set",
+      "blurb": "Four soft, chunky pull-back vehicles with an activity mat designed for toddlers and early walkers.",
+      "badge": "Toddler Toy",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0HHLDJ1YS",
+      "section": "kids",
+      "title": "Fisher-Price Little People DC Super Friends Batman & Joker Vehicle Set",
+      "blurb": "Toddler-friendly push-along superhero vehicles and figures sized for little hands.",
+      "badge": "Toddler Toy",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B09P9HNXTF",
+      "section": "kids",
+      "title": "Fisher-Price Imaginext Jurassic World Dino Chopper Toy Set",
+      "blurb": "Action helicopter with Owen figure and three dinosaur figures for imaginative rescue missions.",
+      "badge": "Action Play",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0GH8V1B24",
+      "section": "kids",
+      "title": "Hasbro Gaming Guess Who? Bluey Edition Board Game",
+      "blurb": "Classic yes-or-no guessing game featuring favorite characters and objects from Bluey.",
+      "badge": "Family Game",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0FH7L3YHC",
+      "section": "kids",
+      "title": "Monopoly Junior Board Game (2-Sided Edition)",
+      "blurb": "Two-in-one double-sided Monopoly board that grows with younger players for family game night.",
       "badge": "Board Game",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0CGY3ZB24",
+      "asin": "B0002HWTNC",
+      "section": "kids",
+      "title": "Ravensburger GraviTrax The Game: Flow Marble Logic Challenge",
+      "blurb": "Solo or group STEM logic puzzle where kids build gravity-powered marble tracks to solve challenges.",
+      "badge": "STEM Game",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0BLCWKQ35",
+      "section": "kids",
+      "title": "Crayola Scribble Scrubbie Pets Glow Ocean Playset",
+      "blurb": "Color, wash, and re-color glow-in-the-dark ocean pet figures with washable markers and tub.",
+      "badge": "Arts & Crafts",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0FMYVKFVT",
       "section": "lego",
-      "title": "LEGO Star Wars Millennium Falcon Display Model (75375)",
-      "blurb": "Mid-scale Starship Collection build of Han Solo's iconic freighter with a display stand and nameplate.",
+      "title": "LEGO Star Wars Grogu (Mandalorian Apprentice) 75446",
+      "blurb": "Buildable Star Wars Grogu display figure with signature details for fans and collectors.",
       "badge": "Star Wars",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0CGY22J6Y",
+      "asin": "B0FMYWMB4X",
       "section": "lego",
-      "title": "LEGO Star Wars R2-D2 25th Anniversary Building Set",
-      "blurb": "Detailed brick-built R2-D2 display model with rotating head, periscope, and anniversary minifigure.",
+      "title": "LEGO Star Wars SMART Play: Luke's Landspeeder 75420",
+      "blurb": "Iconic Tatooine landspeeder build with interactive play features and Star Wars characters.",
       "badge": "Star Wars",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0FMYTPFH3",
+      "asin": "B0FMYWLLNJ",
       "section": "lego",
-      "title": "LEGO Star Wars SMART Play: Luke's Red Five X-Wing (75423)",
-      "blurb": "Interactive X-Wing starfighter set designed for dynamic play and classic Rebel Alliance display.",
+      "title": "LEGO Star Wars AT-RT Attack 75444",
+      "blurb": "Poseable Republic walker vehicle set built for clone-era battles and display.",
       "badge": "Star Wars",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0FMS843F4",
+      "asin": "B0D8HMR6WW",
       "section": "lego",
-      "title": "LEGO Star Wars Venator-Class Attack Cruiser (75441)",
-      "blurb": "Clone Wars-era Republic starship build featuring twin bridge towers and sleek angled hull details.",
+      "title": "LEGO Star Wars Creative Play Droid Builder 75392",
+      "blurb": "Build and customize four classic Star Wars droids with mix-and-match accessories for family building.",
       "badge": "Star Wars",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0CPQ6VGB5",
+      "asin": "B0DRW6CYGQ",
       "section": "lego",
-      "title": "LEGO Icons Medieval Town Square Building Set (10332)",
-      "blurb": "Detailed medieval village display with farmhouse, cheese factory, inn, watchtower, and minifigures.",
-      "badge": "LEGO Icons",
+      "title": "LEGO Star Wars AT-ST Walker Adult Collector Display Set",
+      "blurb": "Detailed Imperial AT-ST Walker display model crafted for adult Star Wars builders.",
+      "badge": "Adults 18+",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0DJ18ZWYQ",
+      "asin": "B0G2T1VJH5",
       "section": "lego",
-      "title": "LEGO Botanicals Lucky Bamboo Building Set (10344)",
-      "blurb": "Tranquil brick-built lucky bamboo plant in a decorative pot with pebbles for desk or shelf decor.",
-      "badge": "Botanicals",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0DRW5DH6Q",
-      "section": "lego",
-      "title": "LEGO Botanicals Japanese Red Maple Bonsai Tree (10348)",
-      "blurb": "Autumn-toned bonsai display kit with layered red and orange foliage in a dark green pot.",
-      "badge": "Botanicals",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0DX3J8SNJ",
-      "section": "lego",
-      "title": "LEGO Technic Lamborghini Revuelto Super Sports Car (42214)",
-      "blurb": "Authentic Technic supercar build with sculpted bodywork and mechanical engineering details.",
-      "badge": "Technic",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0FMS84RFJ",
-      "section": "lego",
-      "title": "LEGO Speed Champions Back to the Future Time Machine (77256)",
-      "blurb": "Compact Speed Champions build of the famous movie DeLorean with iconic time-travel details.",
-      "badge": "Speed Champions",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0G2T1J3YH",
-      "section": "lego",
-      "title": "LEGO Speed Champions Fast & Furious Toyota Supra MK4 (77260)",
-      "blurb": "Sleek street-racing Supra replica with rear wing, racing decals, and driver minifigure.",
-      "badge": "Speed Champions",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0DRW5SRH5",
-      "section": "lego",
-      "title": "LEGO Harry Potter Thestral Family Building Set (76458)",
-      "blurb": "Posable brick-built Thestral figures with articulated wings for Wizarding World fans.",
+      "title": "LEGO Harry Potter Hogwarts House Crest 76462",
+      "blurb": "Wizarding World crest building set that makes a fun build and shelf display for Harry Potter fans.",
       "badge": "Harry Potter",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0G2SZ911F",
+      "asin": "B0DRW8231P",
       "section": "lego",
-      "title": "LEGO Minecraft Chicken Jockey Desert Attack (21592)",
-      "blurb": "Action-packed Minecraft desert biome set with mob figures and interactive play features.",
+      "title": "LEGO Minecraft The Creeper Building Set 21276",
+      "blurb": "Large poseable brick-built Creeper figure for Minecraft fans to play with or display.",
       "badge": "Minecraft",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0FXN2JWST",
-      "section": "tech",
-      "title": "Amazon Echo Dot (Newest Model) Compact Smart Speaker",
-      "blurb": "Compact Alexa smart speaker with rich room-filling sound, smart home hub control, and voice timers.",
-      "badge": "Smart Home",
+      "asin": "B0FMS8D34Q",
+      "section": "lego",
+      "title": "LEGO Minecraft Steve's Taiga Adventure 21583",
+      "blurb": "Hands-on Minecraft taiga biome playset featuring Steve and action accessories.",
+      "badge": "Minecraft",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0F66NH2ZX",
-      "section": "tech",
-      "title": "Anker Prime 20,100mAh 3-Port Portable Power Bank",
-      "blurb": "High-capacity travel power bank with three fast-charging ports for laptops, tablets, and phones.",
-      "badge": "Charging",
+      "asin": "B0FMS87VKQ",
+      "section": "lego",
+      "title": "LEGO Speed Champions McLaren W1 Supercar 77257",
+      "blurb": "Sleek McLaren W1 replica with racing details and driver minifigure for car fans.",
+      "badge": "Speed Champions",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0FB8FSBJS",
-      "section": "tech",
-      "title": "Anker 100W Max 3-Port GaN USB-C Charger with Smart Display",
-      "blurb": "Compact GaN wall charger with live power readout and three ports to charge a laptop and phone together.",
-      "badge": "Charging",
+      "asin": "B0FMYYFBQ2",
+      "section": "lego",
+      "title": "LEGO Speed Champions F1 ACADEMY Race Car 77258",
+      "blurb": "Formula racing build with authentic livery details and driver minifigure.",
+      "badge": "Speed Champions",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0FY6WBDMP",
-      "section": "tech",
-      "title": "EcoFlow Rapid Mag Qi2.2 25W MagSafe-Compatible Power Bank",
-      "blurb": "Snap-on wireless magnetic battery pack with fast Qi2.2 charging for cable-free top-ups.",
-      "badge": "Charging",
+      "asin": "B0FMS75M6P",
+      "section": "lego",
+      "title": "LEGO Creator 3-in-1 Retro Gaming Console 31380",
+      "blurb": "Nostalgic 3-in-1 build that converts between a retro gaming console and two bonus tech models.",
+      "badge": "Creator 3-in-1",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B09944VF6S",
-      "section": "tech",
-      "title": "Anker Soundcore 2 IPX7 Waterproof Bluetooth Speaker",
-      "blurb": "Rugged portable speaker with dual drivers, BassUp technology, and up to 24 hours of battery life.",
-      "badge": "Speaker",
+      "asin": "B0DRW72Q6B",
+      "section": "lego",
+      "title": "LEGO Disney Angel (Lilo & Stitch) Display Building Set",
+      "blurb": "Poseable brick-built Angel figure from Lilo & Stitch that doubles as cute room decor.",
+      "badge": "Disney",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0D6WD2QSQ",
+      "asin": "B0H9B4W7MW",
       "section": "tech",
-      "title": "Bose SoundLink Flex Portable Bluetooth Speaker (2nd Gen)",
-      "blurb": "Crisp, balanced outdoor speaker with PositionIQ audio tuning and a waterproof, dustproof shell.",
-      "badge": "Speaker",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0CVLD42PD",
-      "section": "tech",
-      "title": "Bose SoundLink Max Waterproof Portable Bluetooth Speaker",
-      "blurb": "Large-format party speaker with deep bass, IP67 weatherproofing, and a built-in carry handle.",
-      "badge": "Speaker",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0CCK36RSY",
-      "section": "tech",
-      "title": "JBL Authentics 500 Retro-Styled Smart Home Speaker",
-      "blurb": "Classic grille design paired with Dolby Atmos music support and dual voice-assistant compatibility.",
-      "badge": "Smart Audio",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0F4RT7HFT",
-      "section": "tech",
-      "title": "JBL Tour One M3 Smart TX Over-Ear Headphones",
-      "blurb": "Flagship noise-cancelling headphones with an included smart audio transmitter for in-flight entertainment.",
+      "title": "Sony WH-1000XM6 Wireless Noise-Canceling Headphones",
+      "blurb": "Sony's flagship over-ear headphones with next-generation noise cancellation and all-day comfort.",
       "badge": "Headphones",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0D3629RB6",
+      "asin": "B0HF9V25FZ",
       "section": "tech",
-      "title": "JBL Live Beam 3 Noise-Cancelling True Wireless Earbuds",
-      "blurb": "Adaptive ANC earbuds with up to 48 hours of total playback and a touchscreen smart charging case.",
+      "title": "Sony WH-1000XM4C (2nd Gen) Wireless Noise-Canceling Headphones",
+      "blurb": "Fan-favorite over-ear wireless headphones with reliable active noise cancellation for travel and work.",
+      "badge": "Headphones",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0DGVWF79V",
+      "section": "tech",
+      "title": "Sony LinkBuds Fit Truly Wireless Noise-Canceling Earbuds",
+      "blurb": "Lightweight noise-canceling earbuds with a secure Air Fitting Supporter for commuting and workouts.",
       "badge": "Earbuds",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0DWHB886R",
+      "asin": "B0CDWWS127",
       "section": "tech",
-      "title": "Sony WF-C710N Truly Wireless Noise-Cancelling Earbuds",
-      "blurb": "Lightweight everyday earbuds with active noise cancellation, clear call quality, and Glass Blue finish.",
-      "badge": "Earbuds",
+      "title": "Amazon Echo Show 21 Smart Kitchen & Home Hub",
+      "blurb": "Wall-mountable 21-inch Full HD smart display for family calendars, recipes, streaming, and smart home control.",
+      "badge": "Smart Home",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0CB92B33W",
+      "asin": "B0CFPTK5JG",
       "section": "tech",
-      "title": "Samsung 25W Super Fast USB-C Wall Charger with Cable",
-      "blurb": "Compact travel-friendly 25W USB-C power adapter bundled with a USB-C to USB-C cable.",
-      "badge": "Charging",
+      "title": "Amazon Kindle Paperwhite 16GB E-Reader",
+      "blurb": "Glare-free 7-inch e-reader with faster page turns, waterproof build, and weeks of battery life.",
+      "badge": "E-Reader",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0GR1K5HK1",
+      "asin": "B0DVQQGMCZ",
+      "section": "tech",
+      "title": "Amazon Kindle Scribe 32GB Digital Notebook & E-Reader",
+      "blurb": "Large 11-inch paper-like display for reading e-books, taking handwritten notes, and marking up documents.",
+      "badge": "E-Reader",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0D38HHCG9",
+      "section": "tech",
+      "title": "Amazon Fire HD 8 Kids Tablet (Ages 3\u20137)",
+      "blurb": "Kid-proof 8-inch HD tablet with parental controls, sturdy bumper case, and ad-free family content.",
+      "badge": "Kids Tech",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0D6W8GSL3",
+      "section": "tech",
+      "title": "Bose SoundLink Flex II Portable Waterproof Bluetooth Speaker",
+      "blurb": "Rugged IP67 waterproof and dustproof portable speaker with crisp Bose sound and long battery life.",
+      "badge": "Bluetooth Speaker",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0D6W8XQ6J",
+      "section": "tech",
+      "title": "Bose Smart Dolby Atmos All-in-One TV Soundbar",
+      "blurb": "Compact Dolby Atmos soundbar with A.I. Dialogue Mode for clearer voices and room-filling TV audio.",
+      "badge": "Home Audio",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0DN35M7S9",
+      "section": "tech",
+      "title": "JBL Charge 6 Portable Waterproof & Drop-Proof Speaker",
+      "blurb": "Durable portable Bluetooth speaker built for bold outdoor sound, water resistance, and device charging.",
+      "badge": "Bluetooth Speaker",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B09GJZKQ3K",
+      "section": "tech",
+      "title": "JBL Flip 6 Portable Waterproof Bluetooth Speaker",
+      "blurb": "Compact two-way waterproof speaker that travels easily from the kitchen counter to the patio.",
+      "badge": "Bluetooth Speaker",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0CTNX1VK2",
+      "section": "tech",
+      "title": "JBL Clip 5 Ultra-Portable Waterproof Clip-On Speaker",
+      "blurb": "Pocket-sized waterproof Bluetooth speaker with an integrated carabiner clip for backpacks and strollers.",
+      "badge": "Portable Audio",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B00IJ0ALYS",
       "section": "tools",
-      "title": "DEWALT 20V MAX 3-Tool Brushless Power Tool Combo Set",
-      "blurb": "Cordless brushless workshop starter kit with drill, impact driver, and third essential 20V tool.",
+      "title": "DEWALT 20V MAX Cordless Drill & Impact Driver 2-Tool Combo Kit (DCK240C2)",
+      "blurb": "Everyday workshop staple bundling a 20V MAX drill/driver, impact driver, two batteries, charger, and bag.",
       "badge": "Power Tools",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0BQCWH5KF",
+      "asin": "B0D45VX1FG",
       "section": "tools",
-      "title": "DEWALT 20V MAX XR 1/4-Inch Brushless 3-Speed Impact Driver",
-      "blurb": "High-torque brushless impact driver with 3-speed precision control and built-in LED work light.",
+      "title": "DEWALT 20V MAX XR 1/4-Inch Cordless Impact Driver (DCF860B)",
+      "blurb": "High-torque brushless XR impact driver bare tool for heavy fastening and deck projects.",
       "badge": "Power Tools",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B01BHJE0J4",
+      "asin": "B0D8TM7XK8",
       "section": "tools",
-      "title": "DEWALT 192-Piece SAE & Metric Mechanics Tool Set",
-      "blurb": "Comprehensive 1/4-, 3/8-, and 1/2-inch drive socket and ratchet set in a molded carry case.",
+      "title": "DEWALT 20V MAX XR 1/2-Inch Brushless Hammer Drill Kit",
+      "blurb": "Heavy-duty brushless hammer drill kit paired with a high-capacity 8Ah battery and charger.",
+      "badge": "Power Tools",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0BNWDMHNC",
+      "section": "tools",
+      "title": "DEWALT 20V MAX Green Cross-Line Laser Level (DCLE34021B)",
+      "blurb": "High-visibility green cross-line laser level powered by DEWALT 20V MAX batteries for indoor alignment.",
+      "badge": "Laser Level",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0BCTNCR2G",
+      "section": "tools",
+      "title": "Bosch 18V 2-Tool Cordless Drill & Impact Driver Combo Kit (GXL18V-27B22)",
+      "blurb": "Compact Bosch 18V cordless drill and impact driver set with two batteries and charger for DIY jobs.",
+      "badge": "Power Tools",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B09FCLYGLP",
+      "section": "tools",
+      "title": "Bosch PROFACTOR 18V 1/2-Inch Hammer Drill/Driver (GSB18V-1330CN)",
+      "blurb": "Pro-grade brushless hammer drill bare tool with kickback control for demanding masonry and wood work.",
+      "badge": "Power Tools",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0GZ8KTZX7",
+      "section": "tools",
+      "title": "CRAFTSMAN V20 Cordless Drill Driver & Impact Driver Combo",
+      "blurb": "Two-tool cordless starter kit ideal for household repairs, furniture assembly, and garage projects.",
+      "badge": "Power Tools",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0CPYVKLZQ",
+      "section": "tools",
+      "title": "CRAFTSMAN Versastack 71-Piece Mechanics Tool Set (CMMT45171)",
+      "blurb": "Organized socket and ratchet mechanics kit housed in a stackable Versastack carry case.",
       "badge": "Mechanics Set",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0BWSQFP38",
+      "asin": "B0CPYVKG7F",
       "section": "tools",
-      "title": "DEWALT 18-Inch Rolling Tool Storage Bag with 27 Pockets",
-      "blurb": "Heavy-duty wheeled jobsite tool bag with telescoping handle and 27 organizer pockets.",
-      "badge": "Tool Storage",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0HP5NSWCY",
-      "section": "tools",
-      "title": "Makita 18V LXT Brushless 1/2-Inch Driver-Drill (Tool Only)",
-      "blurb": "Compact brushless 18V drill-driver built for everyday woodworking, fastening, and DIY projects.",
-      "badge": "Power Tools",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0CKS4FNQQ",
-      "section": "tools",
-      "title": "Bosch 18V Brushless StarlockPlus Oscillating Multi-Tool Kit",
-      "blurb": "Cordless oscillating multi-tool for flush cuts, sanding, and grout removal with snap-in blade changes.",
-      "badge": "Multi-Tool",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0943T93KB",
-      "section": "tools",
-      "title": "Bosch PRO GLM165-22 Blaze 165-Foot Laser Distance Measure",
-      "blurb": "Backlit digital laser tape measure with quick room-area calculation and rugged jobsite housing.",
-      "badge": "Measuring",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B09JCNNT2Q",
-      "section": "tools",
-      "title": "RYOBI ONE+ HP 18V Brushless Cordless Reciprocating Saw",
-      "blurb": "Brushless demolition and pruning saw compatible with the RYOBI 18V ONE+ battery system (tool only).",
-      "badge": "Power Tools",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0CPYWHRXQ",
-      "section": "tools",
-      "title": "CRAFTSMAN 135-Piece SAE & Metric Mechanics Tool Set",
-      "blurb": "1/4-, 3/8-, and 1/2-inch drive ratchets, sockets, and bits organized in a durable blow-molded case.",
+      "title": "CRAFTSMAN 61-Piece 3/8-Inch Drive Mechanics Tool Set (CMMT45161)",
+      "blurb": "Essential 3/8-inch drive sockets, extensions, and ratchet in a compact blow-molded storage case.",
       "badge": "Mechanics Set",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0B11NG8XM",
+      "asin": "B0CNDD5BVY",
       "section": "tools",
-      "title": "Klein Tools 80067 4-Piece Electrical Test Kit",
-      "blurb": "Handy homeowner and electrician diagnostic bundle for checking outlets, voltage, and circuits safely.",
-      "badge": "Electrical",
+      "title": "Klein Tools 93MCLG Self-Leveling Mini Cross-Line Laser Level",
+      "blurb": "Pocket-sized self-leveling green laser level with magnetic mount for hanging shelves, tile, and trim.",
+      "badge": "Laser Level",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0CYHZ1QQ3",
+      "asin": "B0D18Q41PZ",
       "section": "tools",
-      "title": "Klein Tools 6-Piece Coated 12-Point SAE Impact Socket Set",
-      "blurb": "1/2-inch drive color-coded impact sockets engineered for fast size identification on the job.",
-      "badge": "Sockets",
+      "title": "Klein Tools 7-in-1 SAE Impact Socket Set with Ratcheting Handle",
+      "blurb": "Flip-socket impact driver set with a ratcheting handle that consolidates seven common SAE sizes.",
+      "badge": "Hand Tools",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B01M1SJNVU",
+      "asin": "B00BHGJHMI",
       "section": "tools",
-      "title": "Dremel 4300 Rotary Tool Kit with 5 Attachments & 40 Accessories",
-      "blurb": "Variable-speed corded rotary tool with pivot LED light for carving, polishing, grinding, and crafting.",
-      "badge": "Rotary Tool",
+      "title": "Dremel 160-Piece EZ Lock Rotary Tool Accessory Kit (710-08)",
+      "blurb": "Comprehensive cutting, sanding, grinding, and polishing accessory kit in a reusable storage case.",
+      "badge": "Rotary Tools",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B088CL4RKZ",
+      "asin": "B088CH8GD2",
       "section": "bath",
-      "title": "Oral-B iO Series 8 Electric Toothbrush with Travel Case",
-      "blurb": "Smart pressure-sensing oscillating toothbrush with color display, two brush heads, and travel case.",
+      "title": "Oral-B iO9 Genius Rechargeable Electric Toothbrush",
+      "blurb": "Flagship electric toothbrush with seven brushing modes, interactive display, and smart pressure sensor.",
       "badge": "Oral Care",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0B5YPHMW8",
+      "asin": "B0D1DQ7BH9",
       "section": "bath",
-      "title": "Oral-B iO Series 5 Rechargeable Electric Toothbrush",
-      "blurb": "Five smart brushing modes with real-time pressure feedback and a two-minute quadrant timer.",
+      "title": "Oral-B iO2 Rechargeable Electric Toothbrush Starter Kit",
+      "blurb": "Approachable iO-series electric toothbrush with three cleaning modes and automatic pressure protection.",
       "badge": "Oral Care",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0BP69FS5K",
+      "asin": "B09N1ZN1V3",
       "section": "bath",
-      "title": "Oral-B iO Series 3 Clean & Protect Electric Toothbrush",
-      "blurb": "Three daily cleaning modes with micro-vibrating bristles and a gum-protecting pressure sensor.",
+      "title": "Philips Sonicare ProtectiveClean 5100 Gum Health Electric Toothbrush",
+      "blurb": "Sonic rechargeable toothbrush with three modes, built-in pressure alert, and travel case.",
       "badge": "Oral Care",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B078Y357PS",
+      "asin": "B00G5L89JM",
       "section": "bath",
-      "title": "Oral-B Vitality FlossAction Rechargeable Electric Toothbrush",
-      "blurb": "Simple, reliable rechargeable toothbrush powered by Braun with Micropulse bristles.",
-      "badge": "Oral Care",
+      "title": "Philips Sonicare for Kids Replacement Brush Heads (2-Pack)",
+      "blurb": "Genuine soft-bristle click-on replacement heads sized for Philips Sonicare for Kids handles.",
+      "badge": "Kids Oral Care",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B07HBGXJBM",
+      "asin": "B0B69KJH18",
       "section": "bath",
-      "title": "Waterpik Aquarius Countertop Water Flosser",
-      "blurb": "10-pressure-setting water flosser with massage mode and multiple tips for gums and braces.",
+      "title": "Oral-B iO Series Ultimate Clean Replacement Brush Heads",
+      "blurb": "Genuine angled-bristle replacement heads designed specifically for Oral-B iO electric toothbrush handles.",
+      "badge": "Brush Heads",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0DV7RJ9RK",
+      "section": "bath",
+      "title": "Waterpik Cordless 1100 Portable Rechargeable Water Flosser",
+      "blurb": "ADA-accepted cordless water flosser with waterproof design for easy shower and travel use.",
       "badge": "Water Flosser",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0976XW34S",
+      "asin": "B0HLQ15NWB",
       "section": "bath",
-      "title": "Oral-B iO Ultimate Clean Replacement Brush Heads (4-Pack)",
-      "blurb": "Genuine angled-bristle replacement heads designed specifically for Oral-B iO series handles.",
-      "badge": "Oral Care",
+      "title": "Waterpik Cordless Plus 5000 Portable Water Flosser",
+      "blurb": "Rechargeable handheld water flosser that removes plaque along the gumline without cluttering the sink.",
+      "badge": "Water Flosser",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B079HG2SQW",
+      "asin": "B0GFH1VT2G",
       "section": "bath",
-      "title": "Philips Sonicare InterCare Replacement Brush Heads Pack",
-      "blurb": "Extra-long bristle brush heads engineered to clean deeply between teeth and along the gumline.",
-      "badge": "Oral Care",
+      "title": "Waterpik Promax Countertop Water Flosser with SmartAdvance",
+      "blurb": "Full-featured countertop water flosser with ten pressure settings and five interchangeable tips.",
+      "badge": "Water Flosser",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0FB488VGT",
+      "asin": "B08M3F8PQ2",
       "section": "bath",
-      "title": "Eco Twist 4-Piece Cotton Bath Towel & Washcloth Set",
-      "blurb": "Includes two generous 30x58-inch bath towels and two matching washcloths in absorbent cotton.",
+      "title": "Utopia Towels 8-Piece 600 GSM Cotton Plush Bath Towel Set",
+      "blurb": "Ring-spun cotton bath, hand, and washcloth towel bundle built for everyday softness and absorbency.",
       "badge": "Bath Towels",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0FWS25TDR",
+      "asin": "B0CKD7YHSC",
       "section": "bath",
-      "title": "Jessica Simpson Aziza 4-Piece Decorative Bath Towel Set",
-      "blurb": "Coordinated plush bath towel bundle that refreshes a guest or primary bathroom in one step.",
+      "title": "Elegant Comfort 6-Piece Premium Cotton Bath Towel Set",
+      "blurb": "Matching six-piece cotton towel set including bath towels, hand towels, and washcloths for a quick bath refresh.",
       "badge": "Bath Towels",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B009SZ2QFA",
+      "asin": "B0DS2T16N6",
       "section": "bath",
-      "title": "Utopia Towels 1000 GSM 100% Cotton Bath Mats (2-Pack)",
-      "blurb": "Thick hotel-style woven cotton bath mats that absorb water fast and machine-wash cleanly.",
+      "title": "SUPERIOR 100% Cotton Absorbent Bath Mat Set",
+      "blurb": "Machine-washable cotton bath mats that add plush underfoot comfort outside the tub or shower.",
       "badge": "Bath Mats",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0GTN6BXQ1",
+      "asin": "B0H8CQMLYX",
       "section": "bath",
-      "title": "Muddy Mat 2-Piece Velvet Memory Foam Bath Mat Set",
-      "blurb": "Cushioned non-slip memory foam bathroom rugs with a soft velvet-feel top layer.",
-      "badge": "Bath Mats",
+      "title": "Blacksmith Family 8-Pack Adhesive Shower Caddy Organizer Set",
+      "blurb": "No-drill wall-mounted shower shelves with built-in towel bars to keep shampoos and soaps tidy.",
+      "badge": "Shower Storage",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0FXKP8DK3",
-      "section": "bath",
-      "title": "7-Pack Adhesive Bathroom Shower Caddy Organizer Set",
-      "blurb": "No-drill rustproof shower shelves, soap holders, and hooks to keep bottles off the tub ledge.",
-      "badge": "Bath Storage",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B00R70B01O",
+      "asin": "B08QTSSDWV",
       "section": "decor",
-      "title": "Adesso 63-Inch Walnut & White Linen Modern Tripod Floor Lamp",
-      "blurb": "Mid-century inspired wood tripod standing lamp with a crisp white linen drum shade.",
+      "title": "Adesso Black & Antique Brass Modern Floor Lamp",
+      "blurb": "Sleek standing lamp with black and antique brass finishes that elevates living rooms and home offices.",
       "badge": "Lighting",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B07QC462LM",
+      "asin": "B0CGSV229C",
       "section": "decor",
-      "title": "Adesso Colby Minimalist Black LED Floor Lamp",
-      "blurb": "Slim architectural LED standing lamp with a clean matte black profile for reading nooks.",
+      "title": "Lavish Home 65-Inch Modern Floor Lamp with Linen Shade",
+      "blurb": "Tall standing lamp with a warm linen drum shade and included LED bulb for cozy ambient lighting.",
       "badge": "Lighting",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B07ZRVW3CJ",
+      "asin": "B0DPY2YNDW",
       "section": "decor",
-      "title": "Adesso Duet Antique Bronze Table Lamp with Dual Pull Chains",
-      "blurb": "Warm bronze bedside or living room lamp with dual sockets and a soft taupe fabric shade.",
+      "title": "Brightech Ivy Modern Decorative Table Lamp",
+      "blurb": "Sculptural modern accent lamp sized for nightstands, side tables, and reading corners.",
       "badge": "Lighting",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0HGL53HCD",
+      "asin": "B0D2XC49XM",
       "section": "decor",
-      "title": "NEEWER BF04 Smart Uplighter Floor Lamp",
-      "blurb": "Modern ambient uplighter standing lamp for customizable living room and accent lighting.",
-      "badge": "Smart Lighting",
+      "title": "Briever Dimmable Electric Candle Warmer Lamp with Timer",
+      "blurb": "Flameless top-down candle warmer with adjustable brightness and auto shut-off timer for jar candles.",
+      "badge": "Candle Warmer",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B09NQ4NRZ2",
+      "asin": "B079VXLW7L",
       "section": "decor",
-      "title": "Electric Candle Warmer Lamp with Dimmer Control",
-      "blurb": "Flameless top-down warmer lamp that melts jar candles evenly while doubling as a cozy nightlight.",
-      "badge": "Lighting",
+      "title": "DesignOvation Beatrice 27x39 Walnut Framed Wall Mirror",
+      "blurb": "Classic walnut-framed rectangular mirror that brightens entryways, bedrooms, or dining spaces.",
+      "badge": "Wall Mirror",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0C5VQNTQK",
+      "asin": "B0BBGCV7P6",
       "section": "decor",
-      "title": "MONDAY MOOSE Set of 4 Soft Velvet Throw Pillow Covers",
-      "blurb": "Plush hidden-zipper velvet cushion covers for an easy seasonal living room or bedroom refresh.",
-      "badge": "Pillows",
+      "title": "Growsun 20-Inch Black Round Framed Wall Mirror",
+      "blurb": "Minimalist matte-black circle wall mirror suited for entryways, vanities, or gallery walls.",
+      "badge": "Wall Mirror",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0158EQJSY",
+      "asin": "B0F4QTLTH2",
       "section": "decor",
-      "title": "Bedsure GentleSoft Sherpa Fleece Throw Blanket",
-      "blurb": "Reversible velvety fleece and fluffy sherpa couch throw that adds instant winter warmth.",
-      "badge": "Throw Blanket",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0F6NWCQFJ",
-      "section": "decor",
-      "title": "Bedsure GentleSoft Cloud Bubble Sherpa Twin Blanket",
-      "blurb": "Textured bubble-weave plush sherpa blanket designed for cozy movie nights and layered bedding.",
-      "badge": "Throw Blanket",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0BXKJ8XP7",
-      "section": "decor",
-      "title": "Latepis 2x3 Faux Rabbit Fur Plush Accent Throw Rug",
-      "blurb": "Ultra-soft bedside or reading-corner faux fur accent rug with a non-slip backing.",
+      "title": "RUUGME Large Vintage Washable Non-Slip Area Rug",
+      "blurb": "Low-pile vintage-patterned area rug with stain-resistant, machine-washable convenience for busy homes.",
       "badge": "Area Rug",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0GGJ2TGXS",
+      "asin": "B07WF3544D",
       "section": "decor",
-      "title": "Framed Abstract Mountain Landscape Wall Art (Set of 3)",
-      "blurb": "Three coordinated framed mountain canvas prints ready to hang above a sofa or headboard.",
+      "title": "Bedsure GentleSoft Sherpa Fluffy Throw Blanket",
+      "blurb": "Reversible flannel-and-sherpa throw blanket that adds soft warmth to sofas and beds.",
+      "badge": "Throw Blanket",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0CGXC36MR",
+      "section": "decor",
+      "title": "Bedsure Checkered Soft Cozy Couch Throw Blanket",
+      "blurb": "Textured checkered 50x60-inch throw blanket for easy winter layering on a living room couch.",
+      "badge": "Throw Blanket",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0GVN415BK",
+      "section": "decor",
+      "title": "RUURUU Solid Wood Framed Coastal Canvas Wall Art (Set of 3)",
+      "blurb": "Ready-to-hang three-piece ocean landscape canvas set in solid wood frames.",
       "badge": "Wall Art",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0H875CK2V",
+      "asin": "B0G127MMRB",
       "section": "decor",
-      "title": "Framed Botanical Canvas Wall Art Prints (Set of 3)",
-      "blurb": "Neutral nature-inspired framed canvas trio that brings soft greenery tones to any room.",
+      "title": "Zhfmoir Vintage Meadow Landscape Framed Canvas Wall Art (Set of 2)",
+      "blurb": "Two-piece framed meadow and prairie artwork that brings calm botanical tones to any room.",
       "badge": "Wall Art",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0H4LF2NS9",
+      "asin": "B0GGBCJNBW",
       "section": "decor",
-      "title": "Vintage Red Fox Wilderness Framed Canvas Wall Art",
-      "blurb": "Warm rustic wildlife print in a vintage-style frame for dens, hallways, or cabin-inspired spaces.",
-      "badge": "Wall Art",
+      "title": "Modern Geometric 18x18 Throw Pillow Covers (Set of 4)",
+      "blurb": "Coordinated set of four textured geometric cushion covers for an affordable seasonal sofa update.",
+      "badge": "Throw Pillows",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0C8WN349L",
+      "asin": "B00004SGFW",
       "section": "kitchen",
-      "title": "Ninja Combi 14-in-1 Multicooker, Air Fryer Oven & Steamer",
-      "blurb": "Countertop all-in-one cooker that steams, air fries, bakes, and prepares full family meals fast.",
+      "title": "KitchenAid Classic Series 4.5-Quart Tilt-Head Stand Mixer (K45SS)",
+      "blurb": "Dependable 10-speed tilt-head stand mixer with stainless steel bowl for everyday baking and doughs.",
+      "badge": "Stand Mixer",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B00005UP2K",
+      "section": "kitchen",
+      "title": "KitchenAid Artisan Series 5-Quart Tilt-Head Stand Mixer (KSM150PS)",
+      "blurb": "Iconic 5-quart countertop stand mixer with power hub compatible with over a dozen attachments.",
+      "badge": "Stand Mixer",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0811JVWFV",
+      "section": "kitchen",
+      "title": "KitchenAid 12-Cup Programmable Drip Coffee Maker",
+      "blurb": "Programmable 12-cup drip brewer with spiral showerhead for even saturation and a warming plate.",
+      "badge": "Coffee Maker",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0DB4W42VN",
+      "section": "kitchen",
+      "title": "KitchenAid Variable Speed Corded Hand Blender with Attachments",
+      "blurb": "Immersion blender kit for soups, smoothies, and sauces with whisk, chopper, and blending jar.",
+      "badge": "Hand Blender",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B098RCQVRB",
+      "section": "kitchen",
+      "title": "Ninja Foodi Power Blender & Food Processor System (SS401)",
+      "blurb": "Seven-in-one smartTorque blender and processor combo that crushes ice, blends smoothie bowls, and kneads dough.",
+      "badge": "Blender",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0CS3V8M9H",
+      "section": "kitchen",
+      "title": "Ninja Air Fryer XL 6.5-Quart 6-in-1 with MaxCrisp (AF181)",
+      "blurb": "Family-sized air fryer with MaxCrisp, roast, bake, reheat, and dehydrate presets for weeknight dinners.",
       "badge": "Air Fryer",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0DT4F6XJJ",
+      "asin": "B096N28SZP",
       "section": "kitchen",
-      "title": "Our Place Large Wonder Oven 6-in-1 Air Fryer & Toaster Oven",
-      "blurb": "Three-rack 30-quart countertop oven with steam-infusion baking, air frying, and broiling.",
+      "title": "Instant Pot Vortex Plus 6-Quart 6-in-1 Air Fryer with OdorErase",
+      "blurb": "Versatile 6-quart basket air fryer with built-in odor-reducing filtration and crisp EvenCrisp airflow.",
       "badge": "Air Fryer",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0GZLF1QBL",
+      "asin": "B0F9BCY4CD",
       "section": "kitchen",
-      "title": "Cuisinart 10-in-1 Digital Family-Size Air Fryer Toaster Oven",
-      "blurb": "17-liter digital countertop oven with presets for air frying, roasting, toasting, and warming.",
-      "badge": "Air Fryer",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B08CW95ZFR",
-      "section": "kitchen",
-      "title": "Hamilton Beach 4-Slice Countertop Air Fryer Toaster Oven",
-      "blurb": "Compact everyday toaster oven with Sure-Crisp air fry circulation for quick snacks and sides.",
+      "title": "Instant Pot No-Preheat 4-Slice Air Fryer Toaster Oven",
+      "blurb": "Fast-heating countertop toaster oven and air fryer built for toast, roasted veggies, and quick meals.",
       "badge": "Toaster Oven",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B00MVWGQX0",
+      "asin": "B013FDOY96",
       "section": "kitchen",
-      "title": "Cuisinart DCC-3200 14-Cup Programmable Coffee Maker",
-      "blurb": "Brew-strength control, 24-hour programmability, and a large 14-cup glass carafe for busy mornings.",
-      "badge": "Coffee Maker",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B01N6T5QNO",
-      "section": "kitchen",
-      "title": "Cuisinart PerfecTemp 12-Cup Thermal Drip Coffee Maker",
-      "blurb": "Double-wall thermal stainless carafe keeps coffee hot without a scorching warming plate.",
-      "badge": "Coffee Maker",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0811HSC6G",
-      "section": "kitchen",
-      "title": "KitchenAid 12-Cup Spiral Showerhead Drip Coffee Maker",
-      "blurb": "29-hole spiral showerhead evenly saturates coffee grounds for rich, balanced drip coffee.",
-      "badge": "Coffee Maker",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B07S98411N",
-      "section": "kitchen",
-      "title": "Ninja Fresh Brew 12-Cup Stainless Steel Coffee Maker",
-      "blurb": "Programmable 12-cup brewer with Classic and Rich brew modes plus a small-batch setting.",
-      "badge": "Coffee Maker",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0BMGSZMW9",
-      "section": "kitchen",
-      "title": "Ninja Professional Plus DUO 1400W Auto-iQ Blender",
-      "blurb": "72-ounce total-crushing pitcher plus single-serve smoothie cups with preset Auto-iQ programs.",
-      "badge": "Blender",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0DB964918",
-      "section": "kitchen",
-      "title": "Ninja Blast Max Cordless Portable Ice-Crushing Blender",
-      "blurb": "Rechargeable twist-and-go personal blender with enough power to crush ice for smoothies anywhere.",
-      "badge": "Blender",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B087C9XWBT",
-      "section": "kitchen",
-      "title": "Lodge Chef Collection 6-Quart Cast Iron Double Dutch Oven",
-      "blurb": "Pre-seasoned heirloom cast iron Dutch oven whose domed lid doubles as a separate skillet.",
+      "title": "Lodge Essential 6-Quart Enameled Cast Iron Dutch Oven",
+      "blurb": "Heavy-duty enameled cast iron Dutch oven ideal for winter soups, stews, braises, and crusty bread.",
       "badge": "Cookware",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B088SQRPRZ",
+      "asin": "B0FJDZP8D5",
       "section": "kitchen",
-      "title": "Lodge Chef Collection 10-Inch & 12-Inch Cast Iron Skillet Set",
-      "blurb": "Two pre-seasoned American-made cast iron skillets with sloped sides for effortless searing.",
+      "title": "Lodge Chef Collection 3-Piece Cast Iron Skillet Set",
+      "blurb": "Pre-seasoned 8-, 10-, and 12-inch American-made cast iron skillets for stovetop, oven, or grill cooking.",
       "badge": "Cookware",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0HJB7K8C3",
-      "section": "holiday",
-      "title": "STANLEY Quencher ProTour 40 oz Flip-Straw Tumbler",
-      "blurb": "Leakproof flip-straw insulated 40 oz tumbler that keeps winter drinks hot or iced water cold for hours.",
-      "badge": "Winter Gift",
+      "asin": "B0CZ2LZNR9",
+      "section": "kitchen",
+      "title": "Caraway Non-Stick Ceramic 8-Piece Specialty Cookware Set",
+      "blurb": "Naturally slick ceramic-coated pots and pans with matching organizer racks for clutter-free cabinets.",
+      "badge": "Cookware",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0HM9GQML6",
-      "section": "holiday",
-      "title": "STANLEY IceFlow 2.0 30 oz Flip-Straw Tumbler",
-      "blurb": "Cup-holder-friendly 30 oz stainless tumbler with a folding carry handle for commuting and gym days.",
-      "badge": "Winter Gift",
+      "asin": "B07L529JGW",
+      "section": "kitchen",
+      "title": "Pyrex Simply Store 8-Piece Glass Food Storage Container Set",
+      "blurb": "Durable tempered-glass leftover containers with BPA-free lids that go from fridge to microwave.",
+      "badge": "Food Storage",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0CZYYFC2Q",
+      "asin": "B095HCQPFF",
       "section": "holiday",
-      "title": "YETI Rambler 42 oz Insulated Tumbler with Handle",
-      "blurb": "Heavy-duty vacuum-insulated stainless mug with a comfortable handle and reusable straw lid.",
-      "badge": "Winter Gift",
+      "title": "SONGMICS Heavy-Duty Artificial Christmas Tree Storage Bag (Up to 7.5 ft)",
+      "blurb": "Zippered tear-resistant storage bag that keeps disassembled artificial trees dust-free until next winter.",
+      "badge": "Holiday Storage",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0H3CL55YV",
+      "asin": "B0FY4Z83NL",
       "section": "holiday",
-      "title": "YETI Rambler Junior 10 oz Kids Insulated Tumbler",
-      "blurb": "Kid-sized insulated stainless cup with a silicone straw lid built for winter outings and school lunches.",
-      "badge": "Kids Gift",
+      "title": "Heavy-Duty Rolling 9-Foot Christmas Tree Storage Bag with Wheels",
+      "blurb": "Extra-large wheeled tree storage bag with reinforced handles for easy garage or attic pack-up.",
+      "badge": "Holiday Storage",
+      "source": "Amazon Deals",
+      "coupon": true
+    },
+    {
+      "asin": "B078J8GHZH",
+      "section": "holiday",
+      "title": "ProPik Tear-Proof Christmas Ornament & Holiday Accessories Storage Bag",
+      "blurb": "Sturdy tarp storage tote for neatly packing ornaments, garlands, lights, and stockings after the holidays.",
+      "badge": "Holiday Storage",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0DFMBBG9F",
+      "asin": "B0HJ3HC1KZ",
       "section": "holiday",
-      "title": "Karecel 10,400mAh Rechargeable Hand Warmers (2-Pack)",
-      "blurb": "Double-sided pocket hand warmers for cold morning walks, sledding, and winter outdoor games.",
-      "badge": "Winter Gear",
+      "title": "Hearth & Harbor 9-Foot Christmas Tree Storage Bag",
+      "blurb": "Water-resistant holiday tree storage bag with wide dual zippers and sturdy carry straps.",
+      "badge": "Holiday Storage",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0FJLRVNC8",
+      "asin": "B0FHKYW91D",
       "section": "holiday",
-      "title": "Magnetic Rechargeable Electric Hand Warmers with LED Display",
-      "blurb": "Snap-together 2-pack electric pocket warmers with clear digital temperature and battery readouts.",
-      "badge": "Winter Gear",
+      "title": "OCOOPA UT5 Nano Rechargeable Magnetic Hand Warmers (2-Pack)",
+      "blurb": "Ultra-compact snap-together rechargeable hand warmers for cold winter commutes and outdoor sports.",
+      "badge": "Winter Essential",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0F9HS5FK5",
+      "asin": "B0HB3G86J2",
       "section": "holiday",
-      "title": "Exploding Kittens: The Board Game (2\u20136 Players)",
-      "blurb": "Laugh-out-loud family-friendly board game edition of the hit card game for holiday gatherings.",
-      "badge": "Family Game",
+      "title": "Electric Heated Twin Blanket with 6 Heat Settings & Auto Shut-Off",
+      "blurb": "Cozy heated twin blanket with customizable warmth levels and a 12-hour auto shut-off timer.",
+      "badge": "Cozy Winter",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B01LZG7YDW",
+      "asin": "B0G6MDD5SQ",
       "section": "holiday",
-      "title": "CATAN Rivals Deluxe Edition Two-Player Card Game",
-      "blurb": "Compact two-player strategy game set in the world of Catan for cozy winter evenings at home.",
-      "badge": "Family Game",
+      "title": "Wearable Heated Throw Blanket with Sleeves & Foot Pocket",
+      "blurb": "Hands-free electric throw with sleeves and a built-in foot pocket for chilly winter movie nights.",
+      "badge": "Cozy Winter",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0H4KJPX6Z",
+      "asin": "B01LEW4YZE",
       "section": "holiday",
-      "title": "4-Pack Winter Scented Natural Soy Candle Gift Set",
-      "blurb": "Seasonal 28 oz total soy candle gift box with cozy winter fragrances for home ambiance.",
-      "badge": "Holiday Decor",
+      "title": "Bedsure GentleSoft Fleece Winter Throw Blanket",
+      "blurb": "Lightweight yet warm microfiber fleece blanket for curling up on cold January evenings.",
+      "badge": "Cozy Winter",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0DFDZKS3D",
+      "asin": "B0DQY7FHQ1",
       "section": "holiday",
-      "title": "Sweet Water Decor 14 oz Gingerbread Stoneware Holiday Mug",
-      "blurb": "Dishwasher-safe festive ceramic mug made for Christmas morning coffee, tea, or hot cocoa.",
-      "badge": "Holiday Mug",
+      "title": "STANLEY Quencher H2.0 FlowState 40 oz Insulated Tumbler",
+      "blurb": "Vacuum-insulated 40-ounce tumbler with comfort-grip handle and rotating straw lid for New Year hydration goals.",
+      "badge": "New Year Pick",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0DFQ6SCXR",
+      "asin": "B0H47ZSGND",
       "section": "holiday",
-      "title": "Red Snowflakes Sherpa Fleece Holiday Throw Blanket",
-      "blurb": "Festive 50x60-inch red snowflake sherpa throw blanket for holiday movie marathons.",
-      "badge": "Cozy Gift",
+      "title": "STANLEY Quencher ProTour 30 oz Flip-Straw Tumbler",
+      "blurb": "Leakproof flip-straw insulated tumbler built to fit car cupholders for busy commutes and workouts.",
+      "badge": "New Year Pick",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0F1W55LH4",
+      "asin": "B0H32G2CK7",
       "section": "holiday",
-      "title": "Cozy Winter Socks Christmas Ornament Gift Set",
-      "blurb": "Warm winter socks packaged inside a festive ornament gift box ready for gifting.",
-      "badge": "Holiday Gift",
+      "title": "Owala FreeSip 24 oz Special Edition Insulated Water Bottle",
+      "blurb": "Double-wall insulated stainless steel bottle with patented sip-or-swig FreeSip spout and carry loop.",
+      "badge": "New Year Pick",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0FC5XDBQY",
+      "section": "holiday",
+      "title": "WDCOZY Reversible Knitted Gingerbread Holiday Throw Blanket",
+      "blurb": "Soft reversible holiday knit throw blanket to enjoy now or stash away for next December.",
+      "badge": "Holiday Clearance",
       "source": "Amazon Deals"
     }
   ]
