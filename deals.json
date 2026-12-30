@@ -1,818 +1,820 @@
 {
   "site_name": "Daily Deal Finds",
   "affiliate_tag": "russmoore-20",
-  "last_updated": "2026-12-29T05:43:40.936596-05:00",
-  "last_updated_label": "Tuesday, December 29, 2026, 5:43 AM ET",
+  "last_updated": "2026-12-30T05:44:29.974881-05:00",
+  "last_updated_label": "Wednesday, December 30, 2026, 5:44 AM ET",
   "sections": [
     {
       "id": "kids",
       "title": "Kids' Toys",
-      "intro": "Today's toy picks: Kinetic Sand Sweet Station, Mickey Mouse Sticker Wow!, BRIO Builder, Jelly Blox truck kit, Melissa & Doug sushi and dinosaur puzzle sets, UNO Teams, Kanoodle, the Ruko 1088 robot, a PAW Patrol playmat, Toniebox Lite, and a National Geographic marble run."
+      "intro": "Today's toy picks: Mickey Mouse Play-Doh, Phase 10 Tiles, Shashibo puzzles, a Mary Meyer hippo plush, Blippi Color Wonder, Mini Brands board game, Ooze Labs chemistry, Super Mario diorama, a magic tricks set, a farm sensory bin, Jurassic World, and VTech Baby."
     },
     {
       "id": "lego",
       "title": "LEGO",
-      "intro": "Today's LEGO picks: Botanicals Cosmos Flowers, City McLaren race car, DUPLO Grandpa Pig's garden, Classic brick box, Creator Tropical Toucan, Friends Pizza Truck, Super Mario Interactive Peach, Harry Potter Sorting Hat Ceremony, Pok\u00e9mon Arcanine, Lamborghini Revuelto, Star Wars Luke's Landspeeder, and Speed Champions Audi F1 race car."
+      "intro": "Today's LEGO picks: Botanicals Water Lilies, Pink Flower Bouquet and Daisies, NINJAGO anniversary display, City Backhoe Loader, Technic Artemis rocket, Aston Martin F1 car, Creator Retro Camera, Back to the Future Time Machine, Yoda\u2019s Hut, Kakamora, and Fun Indoor Playground."
     },
     {
       "id": "tech",
       "title": "Tech",
-      "intro": "Today's tech picks: Echo Dot Max, Fire TV Stick 4K, Echo Show 8, Kindle Paperwhite Signature Edition, JBL Tune Buds and Clip 5, Bose QuietComfort and Sony WH-CH730N headphones, Anker 100W charger, INSIGNIA 55-inch TV, Fitbit Sense 2, and Apple AirTag."
+      "intro": "Today's tech picks: Echo Show 16, AirPods Pro 3, MacBook Air, iPad Air and iPad mini, Apple Watch Series 12, JBL headphones, Anker and Satechi chargers, Samsung 4K monitor, Aqara smart thermostat, and Acer Chromebook."
     },
     {
       "id": "tools",
       "title": "Tools",
-      "intro": "Today's tool picks: SKIL orbital sander, Amazon Basics household tool kit, DEWALT laser level, IRWIN wire stripper and combination square, CRAFTSMAN mechanics set, driver bits and shop vacuum, BLACK+DECKER screwdriver and impact driver, Klein Tools folding work bench, and WORX pressure washer."
+      "intro": "Today's tool picks: DEWALT sockets, driver bits and handheld vacuum, Klein Tools pliers, laser measure and tool box, CRAFTSMAN long nose pliers, Bosch drill bits, Sperry voltage tester, Titan wrench, a home repair tool kit, and furniture lifters."
     },
     {
       "id": "bath",
       "title": "Toiletries & Bath",
-      "intro": "Today's bath picks: Oral-B iO5, Philips Sonicare 7300 and Quip electric toothbrushes, Sonicare Power Flosser, Boka toothpaste, Christy towel set, cotton washcloths, EUDELE shower caddies, LiBa shower curtain, JDO handheld shower head, a toothbrush counter organizer, and bath loofahs."
+      "intro": "Today's bath picks: Tom's of Maine toothpaste, Method body wash, L'Or\u00e9al shampoo and conditioner, SheaMoisture baby wash and bar soap, Oral-B and Colgate toothbrushes, Softsoap hand soap, Waterpik flosser, Turkish cotton towels, and an automatic soap dispenser."
     },
     {
       "id": "decor",
       "title": "Home Decor",
-      "intro": "Today's home decor picks: EDISHINE floor lamp, One Fire cordless table lamp, Brightown solar string lights, Am\u00e9lie Home and OnesCosy throws, MIULEE pillow covers and curtains, swan canvas wall art, Bedsure area rug, RELEANY runner, and a National Tree Company winter wreath."
+      "intro": "Today's home decor picks: a faux fur throw, winter pillow covers, an uplighter floor lamp, stained glass window film, two washable rugs, Bedsure and Ruvanti bedding, MIULEE curtains, decorative candles, and Govee LED strip lights."
     },
     {
       "id": "kitchen",
       "title": "Kitchen & Small Appliances",
-      "intro": "Today's kitchen picks: Keurig K-Slim, Ninja Luxe Caf\u00e9 and Ninja blender, CAROTE cookware, Amazon Basics Dutch oven, Chefman air fryer, coffee grinder, kettle and panini press, Viking frying pan, Etekcity kitchen scale, and an expandable bamboo drawer organizer."
+      "intro": "Today's kitchen picks: Ninja frozen dessert maker and portable blender, Zojirushi coffee maker, GreenLife and Calphalon cookware, Cuisinart air fryer toaster oven, De'Longhi espresso machine, bella can opener, a cast iron loaf pan, Sweese mugs, Joseph Joseph kitchen utensils, and a drawer organizer."
     },
     {
       "id": "holiday",
       "title": "Holiday Deals",
-      "intro": "Today's holiday picks: National Tree Company Christmas tree clearance, tree and ornament storage, glow sticks and New Year's Eve tablecloths, a hot chocolate banner, a food warming mat, UGG slippers, a Nike kids' beanie, a Bedsure heated blanket, and a label maker and storage bins for a fresh start."
+      "intro": "Today's holiday picks: New Year's Eve party supplies, 2027 glasses, confetti poppers and sparkling cider, a 2027 planner, after-Christmas storage and ornaments, Valentine's Day decorations, and cozy winter slippers and socks."
     }
   ],
   "deals": [
     {
-      "asin": "B0GGN98CTL",
+      "asin": "B0DVLZ8PC5",
       "section": "kids",
-      "title": "Kinetic Sand Sweet Station Set",
-      "blurb": "Moldable sensory play sand for kids ages 5 and up who like to shape and decorate pretend treats.",
-      "badge": "Sensory Play",
-      "source": "Amazon Deals"
+      "title": "Play-Doh Mickey Mouse Clubhouse Happy Stackables",
+      "blurb": "Mickey Mouse-themed Play-Doh set for preschool stacking and creative play.",
+      "badge": "Preschool",
+      "source": "Slickdeals"
     },
     {
-      "asin": "B0D9KWMQ5V",
+      "asin": "B0DQLZHS5Z",
       "section": "kids",
-      "title": "Melissa & Doug Sticker Wow! Disney Mickey Mouse Stamper Bundle",
-      "blurb": "Mickey Mouse sticker stamper bundle for quick, colorful sticker activities.",
+      "title": "Mattel Games Phase 10 Tiles Game",
+      "blurb": "A tile-based version of Phase 10 for family game nights over the winter break.",
+      "badge": "Family Games",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B098K86DG5",
+      "section": "kids",
+      "title": "Shashibo DODECA Magnetic Puzzle Cube, 2-Pack",
+      "blurb": "Pair of shape-shifting magnetic fidget puzzles for hands-on play.",
+      "badge": "Puzzles",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B0BSP33DXK",
+      "section": "kids",
+      "title": "Mary Meyer Jewel Hippo Stuffed Animal",
+      "blurb": "Soft hippo plush for cuddling, story time, and pretend play.",
+      "badge": "Plush",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B08LP1M9N7",
+      "section": "kids",
+      "title": "Crayola Blippi Color Wonder Coloring Set",
+      "blurb": "Blippi-themed coloring set with markers and coloring pages for young artists.",
       "badge": "Arts & Crafts",
-      "source": "Amazon Deals"
+      "source": "Slickdeals"
     },
     {
-      "asin": "B0DFXZXB4T",
+      "asin": "B0CSYNWKDC",
       "section": "kids",
-      "title": "BRIO Builder 34605 Remote Control Set",
-      "blurb": "Builder set from BRIO that combines construction play with remote-control fun.",
-      "badge": "Building Fun",
-      "source": "Amazon Deals"
+      "title": "Mini Brands Add to Cart Family Board Game",
+      "blurb": "Playful shopping-themed Mini Brands board game for family play.",
+      "badge": "Family Games",
+      "source": "Slickdeals"
     },
     {
-      "asin": "B0CP4DMFJ4",
+      "asin": "B07B7W5S3H",
       "section": "kids",
-      "title": "Jelly Blox Vrroom! Truck Kit",
-      "blurb": "A 35-piece truck building kit designed for toddlers and preschoolers.",
-      "badge": "Toddler Favorite",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B000FQ9IG6",
-      "section": "kids",
-      "title": "Melissa & Doug Sushi Slicing Wooden Play Food Set",
-      "blurb": "Wooden pretend sushi set that lets kids practice slicing and serving at an imaginary restaurant.",
-      "badge": "Pretend Play",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0D6X9T62X",
-      "section": "kids",
-      "title": "Mattel Games UNO Teams Card Game",
-      "blurb": "Team-based UNO card game for 2 to 10 players, ages 7 and up.",
-      "badge": "Family Game Night",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0CRSLWS81",
-      "section": "kids",
-      "title": "Educational Insights Kanoodle Ultimate Champion",
-      "blurb": "Brain-teaser puzzle game for kids who enjoy solving logic challenges.",
-      "badge": "Puzzle Fun",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B000MP20BU",
-      "section": "kids",
-      "title": "Melissa & Doug Dinosaur Wooden Chunky Puzzle",
-      "blurb": "Seven-piece wooden dinosaur puzzle with chunky pieces for young children.",
-      "badge": "Early Learning",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B085WPHTHW",
-      "section": "kids",
-      "title": "Ruko 1088 Programmable Robot Toy",
-      "blurb": "Large interactive robot toy that kids can program for hands-on STEM play.",
-      "badge": "STEM Learning",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0DQBQDL8D",
-      "section": "kids",
-      "title": "PAW Patrol Pup Squad Adventure Bay 33-Inch Playmat",
-      "blurb": "Foldable 33-inch playmat for staging PAW Patrol adventures in Adventure Bay.",
-      "badge": "Pretend Play",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0GP97BRL2",
-      "section": "kids",
-      "title": "Toniebox Lite Starter Set",
-      "blurb": "Screen-free audio story and music player starter set for children.",
-      "badge": "Audio Play",
+      "title": "Ooze Labs Chemistry Station Experiment Set",
+      "blurb": "Hands-on chemistry experiment set for curious young scientists.",
+      "badge": "STEM",
       "source": "Ben's Bargains"
     },
     {
-      "asin": "B0BHXPB9XG",
+      "asin": "B0FZGF8G43",
       "section": "kids",
-      "title": "National Geographic Magnetic Marble Run",
-      "blurb": "Buildable marble run that uses magnetic pieces to create tracks for rolling marbles.",
-      "badge": "Building Fun",
+      "title": "Super Mario Wonder Diorama Playset",
+      "blurb": "Super Mario diorama playset for recreating scenes from the Mushroom Kingdom.",
+      "badge": "Pretend Play",
       "source": "Ben's Bargains"
     },
     {
-      "asin": "B0G2T44SK9",
+      "asin": "B0DQXR3L82",
+      "section": "kids",
+      "title": "Skirfy Kids Magic Tricks Set",
+      "blurb": "Magic tricks set with a magician costume and wand for little performers.",
+      "badge": "Pretend Play",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B0FMZTBF8F",
+      "section": "kids",
+      "title": "Creativity for Kids Farm Sensory Bin",
+      "blurb": "Farm-themed sensory play bin for children ages 3 and up.",
+      "badge": "Sensory Play",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B0DB3FSCG9",
+      "section": "kids",
+      "title": "Jurassic World Rebirth Deluxe Mosasaurus Playset",
+      "blurb": "Interactive mosasaurus playset with sound effects for prehistoric adventures.",
+      "badge": "Action Figures",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0CRZ283D1",
+      "section": "kids",
+      "title": "VTech Baby Barnyard Adventure Playset",
+      "blurb": "Farm-themed playset that introduces babies to barnyard animals.",
+      "badge": "Baby & Toddler",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0G2T26R4Z",
       "section": "lego",
-      "title": "LEGO Botanicals Cosmos Flowers (11514)",
-      "blurb": "A small floral building set that becomes a decorative bouquet for a desk or shelf.",
+      "title": "LEGO Botanicals Water Lilies",
+      "blurb": "Build a display of LEGO water lilies that stays fresh all year.",
       "badge": "Botanicals",
-      "source": "BricksValue"
+      "source": "Slickdeals"
     },
     {
-      "asin": "B0DJ18HW8R",
+      "asin": "B0FMS6W31S",
       "section": "lego",
-      "title": "LEGO City F1 Driver with McLaren Race Car (60442)",
-      "blurb": "Compact racing set featuring an F1 driver and a McLaren race car.",
-      "badge": "LEGO City",
-      "source": "BricksValue"
+      "title": "LEGO NINJAGO 15th Anniversary Character Display",
+      "blurb": "Anniversary display set celebrating characters from LEGO NINJAGO.",
+      "badge": "NINJAGO",
+      "source": "Slickdeals"
     },
     {
-      "asin": "B0F2JC33YS",
+      "asin": "B0DHLJ6TR9",
       "section": "lego",
-      "title": "LEGO DUPLO Peppa Pig Grandpa Pig's Garden and Greenhouse (10461)",
-      "blurb": "DUPLO set for young builders to recreate Peppa Pig garden adventures.",
-      "badge": "DUPLO",
-      "source": "BricksValue"
+      "title": "LEGO Botanicals Pretty Pink Flower Bouquet (10342)",
+      "blurb": "Pink LEGO flower bouquet to build and display.",
+      "badge": "Botanicals",
+      "source": "Slickdeals"
     },
     {
-      "asin": "B00NHQF6MG",
+      "asin": "B0G2T4YL87",
       "section": "lego",
-      "title": "LEGO Classic Large Creative Brick Box (10698)",
-      "blurb": "Large assortment of LEGO bricks for open-ended building and imaginative play.",
-      "badge": "Classic",
-      "source": "BricksValue"
+      "title": "LEGO City Yellow Backhoe Loader (60480)",
+      "blurb": "Yellow construction vehicle for LEGO City building and play.",
+      "badge": "City",
+      "source": "Slickdeals"
     },
     {
-      "asin": "B0DRW5YM7M",
+      "asin": "B0FMS8BW3K",
       "section": "lego",
-      "title": "LEGO Creator 3-in-1 Wild Animals: Tropical Toucan (31173)",
-      "blurb": "Versatile Creator set that can be rebuilt into different animal models.",
-      "badge": "Creator 3-in-1",
-      "source": "BricksValue"
+      "title": "LEGO Technic NASA Artemis Space Launch System Rocket",
+      "blurb": "Technic model of the NASA Artemis rocket for space fans.",
+      "badge": "Technic",
+      "source": "Slickdeals"
     },
     {
-      "asin": "B0G2T1CGPK",
+      "asin": "B0DHLK6WLB",
       "section": "lego",
-      "title": "LEGO Friends Pizza Truck (42694)",
-      "blurb": "Mobile pizza truck set for LEGO Friends storytelling and pretend play.",
-      "badge": "Friends",
-      "source": "BricksValue"
-    },
-    {
-      "asin": "B0CV2CNDYZ",
-      "section": "lego",
-      "title": "LEGO Super Mario Adventures with Interactive Peach (71441)",
-      "blurb": "Super Mario building set starring an interactive Princess Peach figure.",
-      "badge": "Super Mario",
-      "source": "BricksValue"
-    },
-    {
-      "asin": "B0FMS7Q3RS",
-      "section": "lego",
-      "title": "LEGO Harry Potter Hogwarts Castle: Sorting Hat Ceremony (76460)",
-      "blurb": "Harry Potter set for recreating the Hogwarts Sorting Hat ceremony.",
-      "badge": "Harry Potter",
-      "source": "BricksValue"
-    },
-    {
-      "asin": "B0G2T4ZZ5T",
-      "section": "lego",
-      "title": "LEGO Pok\u00e9mon Arcanine (72160)",
-      "blurb": "Buildable Pok\u00e9mon model of Arcanine for fans to assemble and display.",
-      "badge": "Pok\u00e9mon",
-      "source": "BricksValue"
-    },
-    {
-      "asin": "B0DX3J8SNJ",
-      "section": "lego",
-      "title": "LEGO Lamborghini Revuelto Super Sports Car (42214)",
-      "blurb": "Detailed LEGO building model of the Lamborghini Revuelto super sports car.",
-      "badge": "Cars",
-      "source": "BricksValue"
-    },
-    {
-      "asin": "B0FMYWMB4X",
-      "section": "lego",
-      "title": "LEGO Star Wars SMART Play: Luke's Landspeeder (75420)",
-      "blurb": "Star Wars SMART Play set featuring Luke's landspeeder.",
-      "badge": "Star Wars",
-      "source": "BricksValue"
-    },
-    {
-      "asin": "B0FMYTJ93W",
-      "section": "lego",
-      "title": "LEGO Speed Champions Audi Revolut F1 Team R26 Race Car (77259)",
-      "blurb": "Buildable Audi Revolut F1 Team R26 race car for racing fans to play with or display.",
+      "title": "LEGO Speed Champions Aston Martin Aramco F1 AMR24 (77245)",
+      "blurb": "Buildable Formula 1 race car model from the Speed Champions line.",
       "badge": "Speed Champions",
-      "source": "BricksValue"
+      "source": "Slickdeals"
     },
     {
-      "asin": "B0D6SZKGT4",
+      "asin": "B0FMS7CRHX",
+      "section": "lego",
+      "title": "LEGO Botanicals Daisies (11508)",
+      "blurb": "Small LEGO daisy build for a bright touch on a shelf or desk.",
+      "badge": "Botanicals",
+      "source": "Brickset"
+    },
+    {
+      "asin": "B0CGY3FHDR",
+      "section": "lego",
+      "title": "LEGO Creator 3 in 1 Retro Camera (31147)",
+      "blurb": "Retro camera model that can be rebuilt as a video camera or a TV.",
+      "badge": "Creator 3 in 1",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B0FMS84RFJ",
+      "section": "lego",
+      "title": "LEGO Speed Champions Back to the Future Time Machine (77256)",
+      "blurb": "Iconic DeLorean time machine from Back to the Future, built in LEGO bricks.",
+      "badge": "Speed Champions",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B0FMYWPSL7",
+      "section": "lego",
+      "title": "LEGO Star Wars Yoda\u2019s Hut and Jedi Training (75422)",
+      "blurb": "Star Wars building set featuring Yoda\u2019s hut and Jedi training scenes.",
+      "badge": "Star Wars",
+      "source": "Brickset"
+    },
+    {
+      "asin": "B0G2T2742B",
+      "section": "lego",
+      "title": "LEGO Kakamora (43293)",
+      "blurb": "Buildable LEGO Kakamora character set for play or display.",
+      "badge": "Building Set",
+      "source": "Brickset"
+    },
+    {
+      "asin": "B0FMS5W9HT",
+      "section": "lego",
+      "title": "LEGO Fun Indoor Playground (42686)",
+      "blurb": "Indoor playground building set for imaginative LEGO play.",
+      "badge": "Building Set",
+      "source": "Brickset"
+    },
+    {
+      "asin": "B0G37245M5",
       "section": "tech",
-      "title": "Amazon Echo Dot Max Smart Speaker",
-      "blurb": "Alexa smart speaker for music, questions, and controlling compatible smart home devices.",
+      "title": "Amazon Echo Show 16",
+      "blurb": "Large smart display for entertainment, recipes, reminders, and smart home controls.",
       "badge": "Smart Home",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0G4XRP464",
-      "section": "tech",
-      "title": "Amazon Fire TV Stick 4K Streaming Device",
-      "blurb": "Streaming stick for bringing 4K movies, shows, and apps to a compatible TV.",
-      "badge": "Streaming",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0DC8ZMR1P",
-      "section": "tech",
-      "title": "Amazon Echo Show 8 Smart Display",
-      "blurb": "Smart display with an 8.7-inch screen for video, recipes, and everyday Alexa help.",
-      "badge": "Smart Display",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0C8RR4WN3",
-      "section": "tech",
-      "title": "Amazon Kindle Paperwhite Signature Edition 32GB",
-      "blurb": "E-reader with 32GB of storage, an auto-adjusting front light, and wireless charging.",
-      "badge": "E-Reader",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0C1QWWZR4",
-      "section": "tech",
-      "title": "JBL Tune Buds Noise Cancelling Earbuds",
-      "blurb": "True wireless earbuds with noise cancellation for music and podcasts on the go.",
-      "badge": "Earbuds",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0DZHR44J9",
-      "section": "tech",
-      "title": "Bose QuietComfort Wireless Noise Cancelling Headphones",
-      "blurb": "Over-ear Bluetooth headphones with active noise cancellation for travel or quiet listening.",
-      "badge": "Headphones",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0HFB7HP8J",
-      "section": "tech",
-      "title": "Sony WH-CH730N Wireless Noise Cancelling Headphones",
-      "blurb": "Lightweight over-ear Sony headphones with wireless listening and noise cancellation.",
-      "badge": "Headphones",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0CTP56C5R",
-      "section": "tech",
-      "title": "JBL Clip 5 Portable Bluetooth Speaker",
-      "blurb": "Ultra-portable waterproof Bluetooth speaker that clips onto a bag for music anywhere.",
-      "badge": "Portable Audio",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0FB8FSBJS",
-      "section": "tech",
-      "title": "Anker 100W Max 3-Port USB-C Charger",
-      "blurb": "Three-port USB-C charger with a smart display for charging multiple devices.",
-      "badge": "Charging",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0DW9JZKWK",
-      "section": "tech",
-      "title": "INSIGNIA 55-Inch QF Series 4K QLED Smart Fire TV",
-      "blurb": "55-inch 4K QLED television with built-in Fire TV streaming and Alexa voice control.",
-      "badge": "Television",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0B4N2T7GL",
-      "section": "tech",
-      "title": "Fitbit Sense 2 Health and Fitness Smartwatch",
-      "blurb": "Fitness smartwatch for tracking activity and health metrics as a new year begins.",
-      "badge": "Fitness Tech",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0GJTFXNRX",
-      "section": "tech",
-      "title": "Apple AirTag (2nd Generation)",
-      "blurb": "Item tracker to help keep track of keys, bags, and other belongings.",
-      "badge": "Item Tracker",
-      "source": "Tom's Guide"
-    },
-    {
-      "asin": "B07FKBDNNQ",
-      "section": "tools",
-      "title": "SKIL 5-Inch Random Orbital Sander (SR211601)",
-      "blurb": "Random orbital sander with a cyclonic dust box for smoothing wood and DIY projects.",
-      "badge": "Power Tool",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B08KTV3VB8",
-      "section": "tools",
-      "title": "Amazon Basics 142-Piece Household Tool Kit",
-      "blurb": "Home repair kit with a broad selection of hand tools and storage.",
-      "badge": "Tool Set",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B00FPR11QK",
-      "section": "tools",
-      "title": "DEWALT 5-Beam Laser Level (DW085K)",
-      "blurb": "Five-beam laser for alignment and layout work around the home or jobsite.",
-      "badge": "Measuring Tool",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B000JNNWQ2",
-      "section": "tools",
-      "title": "IRWIN VISE-GRIP 8-Inch Wire Stripping Tool",
-      "blurb": "Eight-inch wire stripper and cutter for electrical repair and DIY wiring projects.",
-      "badge": "Hand Tool",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0D5TTKNZD",
-      "section": "tools",
-      "title": "CRAFTSMAN 256-Piece Mechanics Tool and Socket Set",
-      "blurb": "Large mechanics set combining hand tools and sockets for automotive and home repairs.",
-      "badge": "Tool Set",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B07NC912GX",
-      "section": "tools",
-      "title": "BLACK+DECKER Cordless Screwdriver (BCF601AA)",
-      "blurb": "Cordless screwdriver for assembling furniture and handling everyday fastening tasks.",
-      "badge": "Power Tool",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B00JJ3QY9A",
-      "section": "tools",
-      "title": "BLACK+DECKER 20V MAX Cordless Impact Driver Kit (BDCI20C)",
-      "blurb": "Cordless 20V MAX quarter-inch impact driver kit for driving screws and fasteners.",
-      "badge": "Power Tool",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B07H84CNG9",
-      "section": "tools",
-      "title": "CRAFTSMAN 16-Gallon Wet/Dry Shop Vacuum (CMXEVBE17595)",
-      "blurb": "Large-capacity shop vacuum for cleaning up wet and dry messes in garages and workshops.",
-      "badge": "Workshop",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B005XUHIUM",
-      "section": "tools",
-      "title": "IRWIN 16-Inch Metal Combination Square (1794471)",
-      "blurb": "Metal-body combination square for measuring, marking, and checking right angles.",
-      "badge": "Measuring Tool",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0CQWV8YZK",
-      "section": "tools",
-      "title": "CRAFTSMAN 140-Piece Impact Driver Bit Set",
-      "blurb": "Wide assortment of driver bits for use with impact drivers.",
-      "badge": "Tool Accessories",
-      "source": "Ben's Bargains"
-    },
-    {
-      "asin": "B0DW2521XQ",
-      "section": "tools",
-      "title": "Klein Tools MODbox Folding Work Bench (54410MB)",
-      "blurb": "Folding work bench that provides a portable work surface for home and jobsite projects.",
-      "badge": "Workshop",
-      "source": "Ben's Bargains"
-    },
-    {
-      "asin": "B09H39SKZQ",
-      "section": "tools",
-      "title": "WORX Compact 13-Amp Electric Pressure Washer",
-      "blurb": "Compact electric pressure washer for cleaning patios, driveways, and outdoor surfaces.",
-      "badge": "Outdoor Cleaning",
       "source": "9to5Toys"
     },
     {
-      "asin": "B0B5HVM6JX",
-      "section": "bath",
-      "title": "Oral-B iO5 Limited Rechargeable Electric Toothbrush",
-      "blurb": "Rechargeable electric toothbrush with five cleaning modes.",
-      "badge": "Electric Toothbrush",
-      "source": "Amazon Deals"
+      "asin": "B0FQFB8FMG",
+      "section": "tech",
+      "title": "Apple AirPods Pro 3",
+      "blurb": "Wireless earbuds for music, calls, and everyday listening.",
+      "badge": "Audio",
+      "source": "Tom's Guide"
     },
     {
-      "asin": "B0G67636H9",
-      "section": "bath",
-      "title": "Philips Sonicare 7300 Rechargeable Electric Toothbrush",
-      "blurb": "Sonicare rechargeable toothbrush supplied with three brush heads.",
-      "badge": "Electric Toothbrush",
-      "source": "Amazon Deals"
+      "asin": "B0GR1JTFP8",
+      "section": "tech",
+      "title": "Apple MacBook Air 13-inch (M5, 1TB)",
+      "blurb": "Lightweight Apple laptop for work, school, and home use.",
+      "badge": "Computers",
+      "source": "Tom's Guide"
     },
     {
-      "asin": "B0FQJX3G3M",
-      "section": "bath",
-      "title": "Quip Ultra Lite Sonic Electric Toothbrush",
-      "blurb": "Sonic electric toothbrush with three modes and a mirror mount.",
-      "badge": "Electric Toothbrush",
-      "source": "Amazon Deals"
+      "asin": "B0GQV9W97Q",
+      "section": "tech",
+      "title": "Apple iPad Air 11-inch (M4)",
+      "blurb": "Portable tablet for reading, streaming, schoolwork, and creative projects.",
+      "badge": "Tablets",
+      "source": "Tom's Guide"
     },
     {
-      "asin": "B08MMKYX4P",
+      "asin": "B0HJBCX8VS",
+      "section": "tech",
+      "title": "Apple Watch Series 12",
+      "blurb": "Smartwatch for tracking activity and starting new fitness routines in the new year.",
+      "badge": "Wearables",
+      "source": "Tom's Guide"
+    },
+    {
+      "asin": "B0HPC1JLCQ",
+      "section": "tech",
+      "title": "Apple iPad mini",
+      "blurb": "Compact iPad for travel, reading, and entertainment on the go.",
+      "badge": "Tablets",
+      "source": "Tom's Guide"
+    },
+    {
+      "asin": "B0CT9SBWC9",
+      "section": "tech",
+      "title": "JBL Tune 670NC Wireless On-Ear Headphones",
+      "blurb": "Wireless noise-canceling on-ear headphones for music and travel.",
+      "badge": "Audio",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B0GS5DL4YJ",
+      "section": "tech",
+      "title": "Anker Dynamic 65W Nano Charger",
+      "blurb": "Compact wall charger for compatible phones and other devices.",
+      "badge": "Accessories",
+      "source": "9to5Toys"
+    },
+    {
+      "asin": "B0H85TLJML",
+      "section": "tech",
+      "title": "Samsung ViewFinity S7 32-inch 4K Monitor",
+      "blurb": "Large 4K monitor for a home office or creative workspace.",
+      "badge": "Monitors",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B0GNRSY36V",
+      "section": "tech",
+      "title": "Satechi 3-in-1 MagSafe Charging Stand",
+      "blurb": "Space Black charging stand that keeps compatible Apple devices together on a desk or nightstand.",
+      "badge": "Accessories",
+      "source": "9to5Toys"
+    },
+    {
+      "asin": "B0G25F5XC1",
+      "section": "tech",
+      "title": "Aqara W200 Smart Thermostat",
+      "blurb": "Smart thermostat for managing home comfort during the winter.",
+      "badge": "Smart Home",
+      "source": "9to5Toys"
+    },
+    {
+      "asin": "B0GRBC8NK8",
+      "section": "tech",
+      "title": "Acer Chromebook Spin 314 Convertible Laptop",
+      "blurb": "Convertible Chromebook for browsing, schoolwork, and streaming.",
+      "badge": "Computers",
+      "source": "Bargain Hunter"
+    },
+    {
+      "asin": "B0FSP3NKF2",
+      "section": "tools",
+      "title": "DEWALT 9-Piece 3/8-Inch SAE Deep Impact Socket Set",
+      "blurb": "Deep SAE sockets for home repairs and automotive projects.",
+      "badge": "Hand Tools",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B07CP35PJ3",
+      "section": "tools",
+      "title": "DEWALT 27-Piece Screwdriver and Impact Driver Bit Set",
+      "blurb": "Assorted driver bits for everyday fastening and DIY jobs.",
+      "badge": "Drill Accessories",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B09YXZ4L8T",
+      "section": "tools",
+      "title": "DEWALT 20V Handheld Vacuum (Tool Only)",
+      "blurb": "Cordless handheld vacuum for cars and quick cleanups; battery not included.",
+      "badge": "Cleanup",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B07BX7QJYH",
+      "section": "tools",
+      "title": "Klein Tools J215-8CR Multitool Pliers",
+      "blurb": "Multipurpose pliers and stripper for electrical and repair work.",
+      "badge": "Hand Tools",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B09VJS94G3",
+      "section": "tools",
+      "title": "Klein Tools 93LDM100C Compact Laser Distance Measure",
+      "blurb": "Compact laser measure for rooms, furniture placement, and home projects.",
+      "badge": "Measuring",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B08PFK8YWQ",
+      "section": "tools",
+      "title": "CRAFTSMAN 8-Inch Long Nose Pliers",
+      "blurb": "Long nose pliers for gripping, bending, and reaching into tight spaces.",
+      "badge": "Hand Tools",
+      "source": "Ben's Bargains"
+    },
+    {
+      "asin": "B015SR9HNU",
+      "section": "tools",
+      "title": "Bosch 65-Piece Drilling and Driving Set",
+      "blurb": "Mixed set of drilling and driving accessories for home improvement projects.",
+      "badge": "Drill Accessories",
+      "source": "Ben's Bargains"
+    },
+    {
+      "asin": "B0GLKGF8HY",
+      "section": "tools",
+      "title": "Klein Tools MODbox Small Tool Box",
+      "blurb": "Compact tool box for keeping small tools and supplies organized.",
+      "badge": "Tool Storage",
+      "source": "Ben's Bargains"
+    },
+    {
+      "asin": "B002JGQAQ6",
+      "section": "tools",
+      "title": "Sperry Voltage and Receptacle Tester Kit",
+      "blurb": "Tester kit for checking voltage and outlet wiring around the home.",
+      "badge": "Electrical",
+      "source": "Ben's Bargains"
+    },
+    {
+      "asin": "B0D9GVCHQQ",
+      "section": "tools",
+      "title": "Titan 6-Inch Stubby Adjustable Wrench",
+      "blurb": "Short adjustable wrench for tightening and loosening fasteners in tight spaces.",
+      "badge": "Hand Tools",
+      "source": "Bargain Hunter"
+    },
+    {
+      "asin": "B0H11LL4Z2",
+      "section": "tools",
+      "title": "Grenpro 219-Piece Home and Auto Repair Tool Kit",
+      "blurb": "Broad assortment of tools for household and automotive repairs.",
+      "badge": "Tool Kits",
+      "source": "Bargain Hunter"
+    },
+    {
+      "asin": "B097K7JG56",
+      "section": "tools",
+      "title": "Furniture Lifter Tool, 2-Pack",
+      "blurb": "Lifting tools to help move heavy furniture while rearranging or cleaning.",
+      "badge": "Home Repair",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B00JUJ1E0W",
       "section": "bath",
-      "title": "Philips Sonicare Countertop Power Flosser 5000",
-      "blurb": "Countertop water flosser supplied with two nozzles for daily oral care.",
+      "title": "Tom's of Maine Peppermint Whitening Toothpaste, 2-Pack",
+      "blurb": "Peppermint toothpaste for daily brushing and a fresh-feeling mouth.",
+      "badge": "Oral Care",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B0D1ZBPB9T",
+      "section": "bath",
+      "title": "Method Body Wash Gift Set, 3-Count",
+      "blurb": "Trio of scented body washes for everyday showers.",
+      "badge": "Body Wash",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B07525QJC8",
+      "section": "bath",
+      "title": "L'Or\u00e9al Paris Elvive Total Repair 5 Shampoo",
+      "blurb": "Repairing shampoo for a regular hair-care routine.",
+      "badge": "Hair Care",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B0GVVYY1DV",
+      "section": "bath",
+      "title": "L'Or\u00e9al Paris Elvive Total Repair 5 Conditioner, 2-Pack",
+      "blurb": "Conditioner to pair with your favorite shampoo after washing.",
+      "badge": "Hair Care",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B07NT7RVJF",
+      "section": "bath",
+      "title": "SheaMoisture Baby Wash and Shampoo",
+      "blurb": "Baby wash and shampoo with raw shea, chamomile, and argan oil.",
+      "badge": "Baby Care",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B0B5HT9TSK",
+      "section": "bath",
+      "title": "Oral-B iO3 Electric Toothbrush",
+      "blurb": "Rechargeable electric toothbrush with three cleaning modes and a visual pressure sensor.",
+      "badge": "Oral Care",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B0DHSX9TF8",
+      "section": "bath",
+      "title": "Colgate Kids Advanced Cavity Fighter Toothbrushes, 4-Count",
+      "blurb": "Soft toothbrushes for children\u2019s daily brushing routine.",
+      "badge": "Kids Care",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B07L98GZH9",
+      "section": "bath",
+      "title": "Softsoap Milk & Honey Liquid Hand Soap Refill",
+      "blurb": "Large hand soap refill for bathroom and kitchen dispensers.",
+      "badge": "Hand Soap",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B0DJCJTBY4",
+      "section": "bath",
+      "title": "SheaMoisture African Black Soap Bar, 4-Count",
+      "blurb": "Bar soap multipack for daily cleansing.",
+      "badge": "Body Soap",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B0CNZFNH2G",
+      "section": "bath",
+      "title": "Waterpik Cordless Pulse 3100 Water Flosser",
+      "blurb": "Portable rechargeable water flosser with two settings.",
       "badge": "Oral Care",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0BSRFKKZJ",
+      "asin": "B01BZBWSF2",
       "section": "bath",
-      "title": "Boka Nano-Hydroxyapatite Fluoride-Free Toothpaste",
-      "blurb": "Fluoride-free toothpaste formulated with nano-hydroxyapatite.",
-      "badge": "Oral Care",
+      "title": "SALBAKOS Turkish Cotton Bath Towels, 4-Piece",
+      "blurb": "Navy Turkish cotton bath towels for a refreshed bathroom.",
+      "badge": "Towels",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B093LBPR3C",
+      "asin": "B0F5311G47",
       "section": "bath",
-      "title": "Christy Supreme Hygro 6-Piece Cotton Towel Set",
-      "blurb": "Six-piece cotton set with bath towels, hand towels, and face towels in mocha brown.",
-      "badge": "Bath Towels",
+      "title": "OHIFAST Touchless Automatic Soap Dispenser",
+      "blurb": "Rechargeable touch-free liquid soap dispenser for sinks and countertops.",
+      "badge": "Bath Accessories",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B09NHVSLV4",
-      "section": "bath",
-      "title": "Infinitee Xclusives Cotton Washcloths, 12-Pack",
-      "blurb": "Twelve soft cotton washcloths for everyday baths and showers.",
-      "badge": "Washcloths",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0C1G78CY2",
-      "section": "bath",
-      "title": "EUDELE Adhesive Shower Caddy, 2-Pack",
-      "blurb": "Two adhesive shower organizers with hooks that install without drilling.",
-      "badge": "Shower Organizer",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B00LS9UD2M",
-      "section": "bath",
-      "title": "LiBa Clear Waterproof PEVA Shower Curtain",
-      "blurb": "Clear waterproof shower curtain liner that helps keep water inside the tub.",
-      "badge": "Shower Accessory",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B098NNSVPD",
-      "section": "bath",
-      "title": "JDO 6-Setting High-Pressure Handheld Shower Head",
-      "blurb": "Chrome handheld shower head with six spray settings.",
-      "badge": "Shower Upgrade",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0F1MY38VR",
-      "section": "bath",
-      "title": "Bathroom Counter Organizer with 7 Toothbrush Holders",
-      "blurb": "Countertop bathroom organizer with detachable holders for the family's toothbrushes.",
-      "badge": "Bath Organizer",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0BMQ4QK9S",
-      "section": "bath",
-      "title": "Amazon Essentials Exfoliating Bath Loofahs, 6-Pack",
-      "blurb": "Six multicolor exfoliating loofahs for bath and shower routines.",
-      "badge": "Bath Accessory",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0FPWK9BPK",
+      "asin": "B0H1C768D7",
       "section": "decor",
-      "title": "EDISHINE LED Floor Reading Lamp",
-      "blurb": "Black LED floor lamp that provides bright light for reading corners and living rooms.",
-      "badge": "Floor Lamp",
-      "source": "Amazon Deals"
+      "title": "David's Home Checkered Faux Fur Throw",
+      "blurb": "Textured taupe faux fur throw for a cozy sofa or reading chair.",
+      "badge": "Throws",
+      "source": "Slickdeals"
     },
     {
-      "asin": "B096RRW4GC",
+      "asin": "B0DCN86RQX",
       "section": "decor",
-      "title": "One Fire Rechargeable Cordless Table Lamp",
-      "blurb": "Rechargeable battery-operated lamp that can sit on a bedside table, desk, or shelf.",
-      "badge": "Table Lamp",
-      "source": "Amazon Deals"
+      "title": "Winter Decorative Throw Pillow Covers, 4-Pack",
+      "blurb": "Gray-blue winter-style pillow covers for changing up living room decor.",
+      "badge": "Pillows",
+      "source": "Slickdeals"
     },
     {
-      "asin": "B0FYPGR48K",
+      "asin": "B0HNWTJSQJ",
       "section": "decor",
-      "title": "Brightown 52-Foot Solar Outdoor String Lights",
-      "blurb": "Waterproof solar string lights for patios, porches, and outdoor spaces.",
-      "badge": "Outdoor Lighting",
-      "source": "Amazon Deals"
+      "title": "MediAcous 3-in-1 Uplighter Floor Lamp",
+      "blurb": "Floor lamp combining uplighting, a reading light, and color-changing projection.",
+      "badge": "Lighting",
+      "source": "Slickdeals"
     },
     {
-      "asin": "B0B9348R61",
+      "asin": "B09R1M2S8X",
       "section": "decor",
-      "title": "Am\u00e9lie Home Striped Faux Fur Throw Blanket",
-      "blurb": "Soft beige striped faux fur throw for adding warmth to a sofa.",
-      "badge": "Throw Blanket",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0H1VM2N4L",
-      "section": "decor",
-      "title": "OnesCosy Light Blue Knit Throw Blanket",
-      "blurb": "Lightweight sweater-soft moss knit throw in light blue, sized for cozy evenings.",
-      "badge": "Throw Blanket",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0F66SLTHC",
-      "section": "decor",
-      "title": "MIULEE Moss Green Faux Fur Pillow Covers, Set of 2",
-      "blurb": "Pair of moss green faux fur covers that add texture and a winter feel to sofa pillows.",
-      "badge": "Throw Pillows",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0DCBDHHQQ",
-      "section": "decor",
-      "title": "MIULEE Olive Green Chenille Throw Pillow Covers",
-      "blurb": "Olive green chenille covers for an easy refresh of couch pillows.",
-      "badge": "Throw Pillows",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0GJL6SYZS",
-      "section": "decor",
-      "title": "GAVVENN Black and White Swans Framed Canvas Wall Art",
-      "blurb": "Framed 12-by-16-inch black and white swan artwork for bedroom or living room walls.",
-      "badge": "Wall Art",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0FQ35863X",
-      "section": "decor",
-      "title": "Bedsure 5x7 Faux Wool Area Rug",
-      "blurb": "Beige machine-washable faux wool area rug for living rooms and bedrooms.",
-      "badge": "Area Rug",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0FWJTZ52P",
-      "section": "decor",
-      "title": "RELEANY 2x6 Black and Gold Washable Runner Rug",
-      "blurb": "Abstract black and gold washable runner for hallways and entryways.",
-      "badge": "Runner Rug",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B00EJ2DAX4",
-      "section": "decor",
-      "title": "National Tree Company 24-Inch Pre-Lit Flocked Winter Wreath",
-      "blurb": "Snowy flocked pine wreath with lights for a wintry front door after Christmas.",
-      "badge": "After-Christmas Clearance",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0FP56DCGZ",
-      "section": "decor",
-      "title": "MIULEE Blue Blackout Linen-Style Curtains, 2 Panels",
-      "blurb": "Two 84-inch blue blackout curtain panels for bedrooms and living rooms.",
+      "title": "FEOMOS Stained Glass Window Film",
+      "blurb": "Decorative privacy film that adds a stained-glass look to windows.",
       "badge": "Window Decor",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B0DYV12MGH",
+      "section": "decor",
+      "title": "Hazo Haus Washable Oushak Runner Rug",
+      "blurb": "Low-pile floral runner with an eclectic boho pattern.",
+      "badge": "Rugs",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B0FVSYDS9C",
+      "section": "decor",
+      "title": "Bedsure PureWoven Washed Cotton Duvet Cover Set",
+      "blurb": "Washed cotton duvet cover set for a relaxed bedroom look.",
+      "badge": "Bedding",
+      "source": "Bargain Hunter"
+    },
+    {
+      "asin": "B0CWRWQNDN",
+      "section": "decor",
+      "title": "Ruvanti Cotton Percale Queen Sheet Set",
+      "blurb": "Six-piece cotton percale sheet set for refreshing the bedroom.",
+      "badge": "Bedding",
+      "source": "Bargain Hunter"
+    },
+    {
+      "asin": "B0BN654VLZ",
+      "section": "decor",
+      "title": "MIULEE Natural White Linen Curtains",
+      "blurb": "Textured natural white curtains for bedrooms or living rooms.",
+      "badge": "Curtains",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B083248S3B",
-      "section": "kitchen",
-      "title": "Keurig K-Slim Single Serve Coffee Maker",
-      "blurb": "Slim single-serve coffee maker that brews K-Cup pods and fits smaller countertops.",
-      "badge": "Coffee Maker",
+      "asin": "B0CB12Q7CX",
+      "section": "decor",
+      "title": "Northern Lights Decorative Taper Candles, 2-Pack",
+      "blurb": "Bordeaux and gold taper candles for dinner tables and special evenings.",
+      "badge": "Candles",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0F452YBW1",
-      "section": "kitchen",
-      "title": "Ninja Luxe Caf\u00e9 Premier 3-in-1 Coffee Machine",
-      "blurb": "Coffee machine that makes espresso, drip coffee, and cold brew.",
-      "badge": "Espresso Machine",
+      "asin": "B0BCHW5D94",
+      "section": "decor",
+      "title": "LA JOLIE MUSE Pomegranate & Pine Soy Candle",
+      "blurb": "Winter-scented soy wax candle with pomegranate and pine notes.",
+      "badge": "Candles",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B0HKFBL144",
+      "asin": "B0DNSX229C",
+      "section": "decor",
+      "title": "Soalmost Round Brown Vintage Area Rug",
+      "blurb": "Washable round rug with a vintage look for a living room or bedroom.",
+      "badge": "Rugs",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B09VBZC2CX",
+      "section": "decor",
+      "title": "Govee 100-Foot RGBIC LED Strip Lights",
+      "blurb": "Color-changing smart LED strip lights for bedrooms and party spaces.",
+      "badge": "Lighting",
+      "source": "Amazon Deals"
+    },
+    {
+      "asin": "B0B9CZ6XBQ",
       "section": "kitchen",
-      "title": "CAROTE 23-Piece Nonstick Cookware Set with Detachable Handles",
-      "blurb": "Nonstick pots and pans set with detachable handles for easier storage.",
+      "title": "Ninja CREAMi XL Deluxe Ice Cream Maker",
+      "blurb": "Countertop frozen dessert maker that comes with two pint containers.",
+      "badge": "Small Appliances",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B0C2FF4JD1",
+      "section": "kitchen",
+      "title": "Ninja Blast Portable Cordless Blender",
+      "blurb": "Portable blender for smoothies and drinks at home or on the go.",
+      "badge": "Small Appliances",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B0FKP2L22L",
+      "section": "kitchen",
+      "title": "Zojirushi ZUTTO 5-Cup Drip Coffee Maker",
+      "blurb": "Compact drip coffee maker for smaller batches on quiet winter mornings.",
+      "badge": "Coffee",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B0C6W69VSM",
+      "section": "kitchen",
+      "title": "GreenLife 16-Piece Ceramic Nonstick Cookware Set",
+      "blurb": "Ceramic nonstick cookware set in a cream finish for everyday cooking.",
       "badge": "Cookware",
-      "source": "Amazon Deals"
+      "source": "Slickdeals"
     },
     {
-      "asin": "B073Q9QH5Z",
+      "asin": "B0GYT95J1H",
       "section": "kitchen",
-      "title": "Amazon Basics 7.3-Quart Enameled Cast Iron Dutch Oven",
-      "blurb": "Large enameled cast iron Dutch oven with lid for soups, stews, and bread.",
+      "title": "Calphalon 8-Piece Stainless Steel Cookware Set",
+      "blurb": "Oven-safe stainless steel cookware for stovetop and oven recipes.",
       "badge": "Cookware",
-      "source": "Amazon Deals"
+      "source": "Slickdeals"
     },
     {
-      "asin": "B08DKYBTPH",
+      "asin": "B0GVVJZDQV",
       "section": "kitchen",
-      "title": "Chefman 8-Quart Air Fryer",
-      "blurb": "Family-sized eight-quart air fryer for crisping vegetables, snacks, and main dishes.",
-      "badge": "Air Fryer",
-      "source": "Amazon Deals"
+      "title": "Cuisinart Air Fryer Toaster Oven Combo",
+      "blurb": "Countertop oven that combines air frying and toasting functions.",
+      "badge": "Small Appliances",
+      "source": "Slickdeals"
     },
     {
-      "asin": "B08QJSDBY4",
+      "asin": "B0CWCMH762",
       "section": "kitchen",
-      "title": "Ninja Compact Kitchen System Blender",
-      "blurb": "Blender and kitchen system with a 72-ounce pitcher for smoothies and meal prep.",
-      "badge": "Blender",
-      "source": "Amazon Deals"
+      "title": "De'Longhi Magnifica Start Automatic Espresso Machine",
+      "blurb": "Automatic espresso machine for making coffee drinks at home.",
+      "badge": "Coffee",
+      "source": "Bargain Hunter"
     },
     {
-      "asin": "B0HJF3JHS3",
+      "asin": "B08DVWWKMF",
       "section": "kitchen",
-      "title": "Chefman Conical Burr Coffee Grinder",
-      "blurb": "Coffee grinder with 40 grind settings for freshly ground beans at home.",
-      "badge": "Coffee Accessory",
-      "source": "Amazon Deals"
+      "title": "bella Electric Can Opener and Knife Sharpener",
+      "blurb": "Two-in-one countertop appliance for opening cans and sharpening knives.",
+      "badge": "Small Appliances",
+      "source": "Bargain Hunter"
     },
     {
-      "asin": "B07FNW57J7",
+      "asin": "B0F7RWCLPV",
       "section": "kitchen",
-      "title": "Chefman Electric Kettle with Temperature Control",
-      "blurb": "Electric kettle with five temperature presets for tea and other hot drinks.",
-      "badge": "Electric Kettle",
-      "source": "Amazon Deals"
+      "title": "Nuovva Enameled Cast Iron Bread Loaf Pan",
+      "blurb": "Enameled cast iron loaf pan for baking homemade bread.",
+      "badge": "Bakeware",
+      "source": "Bargain Hunter"
     },
     {
-      "asin": "B0FRQ8VZD4",
+      "asin": "B07SJBPNSL",
       "section": "kitchen",
-      "title": "Viking PureGlide Pro 12-Inch Nonstick Frying Pan",
-      "blurb": "Three-ply nonstick frying pan compatible with induction cooktops.",
-      "badge": "Cookware",
-      "source": "Amazon Deals"
+      "title": "Sweese Porcelain Coffee Mugs, 4-Pack",
+      "blurb": "Set of porcelain mugs for coffee, tea, or hot cocoa.",
+      "badge": "Drinkware",
+      "source": "Bargain Hunter"
     },
     {
-      "asin": "B0113UZJE2",
+      "asin": "B0C9R4KX8K",
       "section": "kitchen",
-      "title": "Etekcity Digital Food Kitchen Scale",
-      "blurb": "Digital kitchen scale for weighing ingredients and measuring portions.",
-      "badge": "Kitchen Gadget",
-      "source": "Amazon Deals"
+      "title": "Joseph Joseph 10-Piece Knife and Utensil Set",
+      "blurb": "Kitchen knife and utensil set for food preparation.",
+      "badge": "Kitchen Tools",
+      "source": "Slickdeals"
     },
     {
-      "asin": "B095H1YK3D",
+      "asin": "B0D5D87HKG",
       "section": "kitchen",
-      "title": "Oridom Expandable Bamboo Kitchen Drawer Organizer",
-      "blurb": "Adjustable bamboo organizer that keeps cutlery and utensils sorted in a drawer.",
-      "badge": "Kitchen Storage",
+      "title": "Expandable Acacia Wood Silverware Drawer Organizer",
+      "blurb": "Eight-compartment wooden organizer for silverware and kitchen utensils.",
+      "badge": "Organization",
+      "source": "Slickdeals"
+    },
+    {
+      "asin": "B0FQV8JLGF",
+      "section": "holiday",
+      "title": "Atonofun 2027 New Year's Eve Party Supplies Kit",
+      "blurb": "Ready-made New Year\u2019s Eve party kit for up to 20 guests.",
+      "badge": "New Year",
+      "source": "Gentleman's Pursuits"
+    },
+    {
+      "asin": "B0DHFWZZMC",
+      "section": "holiday",
+      "title": "2027 New Year's Eve Glasses, 4-Pack",
+      "blurb": "Fun 2027 glasses for countdown celebrations and family photos.",
+      "badge": "New Year",
+      "source": "Gentleman's Pursuits"
+    },
+    {
+      "asin": "B08Q1WQKTS",
+      "section": "holiday",
+      "title": "Confetti Sky Confetti Poppers, 6-Pack",
+      "blurb": "Confetti poppers for welcoming the new year at midnight.",
+      "badge": "New Year",
+      "source": "Gentleman's Pursuits"
+    },
+    {
+      "asin": "B089P2JXYS",
+      "section": "holiday",
+      "title": "Martinelli's Sparkling Apple Cider, 6-Pack",
+      "blurb": "Alcohol-free sparkling cider for a midnight toast with the whole family.",
+      "badge": "New Year",
+      "source": "Gentleman's Pursuits"
+    },
+    {
+      "asin": "B07R7JY91N",
+      "section": "holiday",
+      "title": "BooQool 2027\u20132029 Monthly Pocket Planner",
+      "blurb": "Compact monthly planner for organizing the year ahead.",
+      "badge": "New Year",
+      "source": "Slickdeals",
+      "coupon": true
+    },
+    {
+      "asin": "B08HHDL959",
+      "section": "holiday",
+      "title": "Hearth & Harbor Wrapping Paper Storage Container",
+      "blurb": "Storage container with interior pockets for packing away leftover wrapping paper.",
+      "badge": "After Christmas",
       "source": "Amazon Deals"
     },
     {
-      "asin": "B077YR9FFG",
-      "section": "kitchen",
-      "title": "Chefman Nonstick Panini Press and Sandwich Maker",
-      "blurb": "Countertop panini press for toasted sandwiches and quick weeknight meals.",
-      "badge": "Small Appliance",
-      "source": "Amazon Deals"
+      "asin": "B0HKFMR5VC",
+      "section": "holiday",
+      "title": "HOMESURE Christmas Tree Storage Bag",
+      "blurb": "Heavy-duty storage bag with dual zippers for putting away the holiday tree.",
+      "badge": "After Christmas",
+      "source": "Slickdeals"
     },
     {
-      "asin": "B074D6PB8G",
+      "asin": "B0G4XGL65V",
       "section": "holiday",
-      "title": "National Tree Company 4.5-Foot Pre-Lit Kingswood Fir Slim Tree",
-      "blurb": "Slim pre-lit artificial tree available as after-Christmas clearance for next holiday season.",
-      "badge": "After-Christmas Clearance",
-      "source": "Amazon Deals"
+      "title": "Hallmark Dr. Seuss Grinch Christmas Ornament",
+      "blurb": "Grinch-themed Hallmark ornament on offer in the after-Christmas season.",
+      "badge": "After Christmas",
+      "source": "Slickdeals"
     },
     {
-      "asin": "B0DKJKQFDB",
+      "asin": "B0HKHQ6S1X",
       "section": "holiday",
-      "title": "Cosy Family 7.5-Foot Christmas Tree Storage Bag",
-      "blurb": "Heavy-duty storage bag for packing away an artificial Christmas tree up to 7.5 feet.",
-      "badge": "Holiday Storage",
-      "source": "Amazon Deals"
+      "title": "Valentine's Day Heart Banner Decoration Set",
+      "blurb": "Red, pink, and white heart banner set for early Valentine\u2019s Day decorating.",
+      "badge": "Valentine's Day",
+      "source": "Slickdeals"
     },
     {
-      "asin": "B0DD6QGFRD",
+      "asin": "B0HMW32935",
       "section": "holiday",
-      "title": "TKYHRMAS Christmas Ornament Storage Box",
-      "blurb": "Red ornament storage box with room for up to 128 three-inch ornaments.",
-      "badge": "Holiday Storage",
-      "source": "Amazon Deals"
+      "title": "Valentine's Day Wreath with Tulips and Roses",
+      "blurb": "Floral wreath with pink tulips and red roses for doors and walls.",
+      "badge": "Valentine's Day",
+      "source": "Slickdeals"
     },
     {
-      "asin": "B00N1QPNMA",
+      "asin": "B0G2MZNHVD",
       "section": "holiday",
-      "title": "PartySticks Glow Sticks Party Favors, 100-Pack",
-      "blurb": "One hundred glow sticks to light up a family New Year's Eve countdown.",
-      "badge": "New Year's Eve",
-      "source": "Amazon Deals"
+      "title": "Sorel Men's Falcon Ridge III Slippers",
+      "blurb": "Warm house slippers for cold winter days.",
+      "badge": "Winter",
+      "source": "Slickdeals"
     },
     {
-      "asin": "B0FR4PKM49",
+      "asin": "B0HKFKC1VR",
       "section": "holiday",
-      "title": "6-Pack New Year's Eve Tablecloths",
-      "blurb": "Six disposable New Year's Eve tablecloths for covering tables at a family countdown party.",
-      "badge": "New Year's Eve",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0G257LF72",
-      "section": "holiday",
-      "title": "Hot Chocolate Bar Banner",
-      "blurb": "Winter sign for setting up a hot cocoa station at a New Year's Eve family gathering.",
-      "badge": "Winter Party",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B0HB51YLXG",
-      "section": "holiday",
-      "title": "Electric Food Warming Mat for Parties",
-      "blurb": "Electric warming mat that keeps dishes warm for New Year's Eve guests.",
-      "badge": "Party Hosting",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B08LQTQJ69",
-      "section": "holiday",
-      "title": "UGG Men's Ascot Slippers",
-      "blurb": "UGG slippers for keeping feet warm during cold winter days at home.",
-      "badge": "Cozy Winter",
-      "source": "Ben's Bargains"
-    },
-    {
-      "asin": "B0DPL6R76T",
-      "section": "holiday",
-      "title": "Nike Kids' Peak Futura Beanie",
-      "blurb": "Kids' beanie for staying warm on chilly winter outings.",
-      "badge": "Cozy Winter",
-      "source": "Ben's Bargains"
-    },
-    {
-      "asin": "B0C4GW67YH",
-      "section": "holiday",
-      "title": "Bedsure King Size Dual-Control Heated Blanket",
-      "blurb": "King-size heated blanket with dual controls for cozy winter nights.",
-      "badge": "Winter Comfort",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B09Y8Y925N",
-      "section": "holiday",
-      "title": "Phomemo D30 Portable Bluetooth Label Maker",
-      "blurb": "Portable label maker for labeling holiday storage bins and organizing the home for 2027.",
-      "badge": "New Year Organization",
-      "source": "Amazon Deals"
-    },
-    {
-      "asin": "B08GGYSGFY",
-      "section": "holiday",
-      "title": "IRIS USA 40-Quart Clear Storage Bins with Lids, 6-Pack",
-      "blurb": "Six clear lidded bins for storing decorations and starting the new year organized.",
-      "badge": "New Year Organization",
-      "source": "Amazon Deals"
+      "title": "BISOUSOX Women's Fuzzy Slipper Socks",
+      "blurb": "Cozy fuzzy slipper socks for staying warm indoors this winter.",
+      "badge": "Winter",
+      "source": "Slickdeals",
+      "coupon": true
     }
   ]
 }
